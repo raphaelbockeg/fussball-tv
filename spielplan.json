@@ -1,26 +1,6 @@
 {
- "aktualisiert": "2026-11-28T07:50:00+01:00",
+ "aktualisiert": "2026-11-29T07:30:00+01:00",
  "bayern": [
-  {
-   "anstoss": "2026-11-28T15:30:00+01:00",
-   "wettbewerb": "Bundesliga",
-   "runde": "11. Spieltag",
-   "heim": "Hamburger SV",
-   "gast": "FC Bayern",
-   "sender": [
-    {
-     "name": "Sky",
-     "art": "pay",
-     "info": "Einzelspiel"
-    },
-    {
-     "name": "DAZN",
-     "art": "pay",
-     "info": "nur Konferenz"
-    }
-   ],
-   "bestaetigt": true
-  },
   {
    "anstoss": "2026-12-01T20:45:00+01:00",
    "wettbewerb": "DFB-Pokal",
@@ -511,7 +491,7 @@
  ],
  "tabellen": {
   "bundesliga": {
-   "stand": "nach dem Freitagsspiel des 11. Spieltags",
+   "stand": "nach dem 11. Spieltag (ohne Sonntagsspiele)",
    "zeilen": [
     {
      "platz": 1,
@@ -528,14 +508,14 @@
     {
      "platz": 2,
      "team": "FC Bayern",
-     "sp": 10,
+     "sp": 11,
      "s": 6,
-     "u": 4,
+     "u": 5,
      "n": 0,
      "tore": 30,
      "gegen": 10,
      "diff": 20,
-     "pkt": 22
+     "pkt": 23
     },
     {
      "platz": 3,
@@ -588,41 +568,89 @@
     {
      "platz": 7,
      "team": "Eintracht Frankfurt",
-     "sp": 10,
+     "sp": 11,
      "s": 4,
-     "u": 3,
+     "u": 4,
      "n": 3,
-     "tore": 16,
-     "gegen": 20,
+     "tore": 18,
+     "gegen": 22,
      "diff": -4,
-     "pkt": 15
+     "pkt": 16
     },
     {
      "platz": 8,
      "team": "VfB Stuttgart",
-     "sp": 10,
+     "sp": 11,
      "s": 4,
-     "u": 1,
+     "u": 2,
      "n": 5,
-     "tore": 15,
-     "gegen": 15,
+     "tore": 17,
+     "gegen": 17,
      "diff": 0,
-     "pkt": 13
+     "pkt": 14
     },
     {
      "platz": 9,
-     "team": "SV Elversberg",
-     "sp": 10,
-     "s": 4,
-     "u": 1,
-     "n": 5,
-     "tore": 17,
-     "gegen": 19,
-     "diff": -2,
+     "team": "1. FC Köln",
+     "sp": 11,
+     "s": 3,
+     "u": 4,
+     "n": 4,
+     "tore": 16,
+     "gegen": 15,
+     "diff": 1,
      "pkt": 13
     },
     {
      "platz": 10,
+     "team": "SC Paderborn 07",
+     "sp": 11,
+     "s": 3,
+     "u": 4,
+     "n": 4,
+     "tore": 16,
+     "gegen": 16,
+     "diff": 0,
+     "pkt": 13
+    },
+    {
+     "platz": 11,
+     "team": "1. FSV Mainz 05",
+     "sp": 11,
+     "s": 4,
+     "u": 1,
+     "n": 6,
+     "tore": 21,
+     "gegen": 23,
+     "diff": -2,
+     "pkt": 13
+    },
+    {
+     "platz": 12,
+     "team": "SV Elversberg",
+     "sp": 11,
+     "s": 4,
+     "u": 1,
+     "n": 6,
+     "tore": 17,
+     "gegen": 24,
+     "diff": -7,
+     "pkt": 13
+    },
+    {
+     "platz": 13,
+     "team": "Hamburger SV",
+     "sp": 11,
+     "s": 4,
+     "u": 1,
+     "n": 6,
+     "tore": 10,
+     "gegen": 24,
+     "diff": -14,
+     "pkt": 13
+    },
+    {
+     "platz": 14,
      "team": "FC Augsburg",
      "sp": 10,
      "s": 3,
@@ -634,7 +662,7 @@
      "pkt": 12
     },
     {
-     "platz": 11,
+     "platz": 15,
      "team": "TSG Hoffenheim",
      "sp": 10,
      "s": 4,
@@ -646,75 +674,27 @@
      "pkt": 12
     },
     {
-     "platz": 12,
-     "team": "Hamburger SV",
-     "sp": 10,
-     "s": 4,
-     "u": 0,
-     "n": 6,
-     "tore": 10,
-     "gegen": 24,
-     "diff": -14,
-     "pkt": 12
-    },
-    {
-     "platz": 13,
-     "team": "1. FSV Mainz 05",
-     "sp": 10,
-     "s": 3,
-     "u": 1,
-     "n": 6,
-     "tore": 19,
-     "gegen": 22,
-     "diff": -3,
-     "pkt": 10
-    },
-    {
-     "platz": 14,
-     "team": "1. FC Köln",
-     "sp": 10,
-     "s": 2,
-     "u": 4,
-     "n": 4,
-     "tore": 11,
-     "gegen": 15,
-     "diff": -4,
-     "pkt": 10
-    },
-    {
-     "platz": 15,
-     "team": "SC Paderborn 07",
-     "sp": 10,
-     "s": 2,
-     "u": 4,
-     "n": 4,
-     "tore": 8,
-     "gegen": 15,
-     "diff": -7,
-     "pkt": 10
-    },
-    {
      "platz": 16,
      "team": "FC Schalke 04",
-     "sp": 10,
+     "sp": 11,
      "s": 1,
      "u": 4,
-     "n": 5,
-     "tore": 5,
-     "gegen": 11,
-     "diff": -6,
+     "n": 6,
+     "tore": 6,
+     "gegen": 19,
+     "diff": -13,
      "pkt": 7
     },
     {
      "platz": 17,
      "team": "1. FC Union Berlin",
-     "sp": 10,
+     "sp": 11,
      "s": 1,
      "u": 4,
-     "n": 5,
-     "tore": 8,
-     "gegen": 26,
-     "diff": -18,
+     "n": 6,
+     "tore": 9,
+     "gegen": 28,
+     "diff": -19,
      "pkt": 7
     },
     {
