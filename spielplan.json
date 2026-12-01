@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-30T09:45:00+01:00",
+ "aktualisiert": "2026-12-01T07:24:40+01:00",
  "bayern": [
   {
    "anstoss": "2026-12-01T20:45:00+01:00",
@@ -104,11 +104,11 @@
  ],
  "nfl": [
   {
-   "anstoss": "2026-12-01T02:15:00+01:00",
+   "anstoss": "2026-12-04T02:15:00+01:00",
    "wettbewerb": "NFL",
-   "runde": "Woche 12",
-   "heim": "Tampa Bay Buccaneers",
-   "gast": "Carolina Panthers",
+   "runde": "Woche 13",
+   "heim": "Los Angeles Rams",
+   "gast": "Kansas City Chiefs",
    "sender": [
     {
      "name": "RTL",
@@ -118,25 +118,10 @@
     {
      "name": "Sky",
      "art": "pay",
-     "info": "Sky Sport NFL / Top Event"
+     "info": "Sky Sport"
     }
    ],
    "bestaetigt": true
-  },
-  {
-   "anstoss": "2026-12-04T02:15:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 13",
-   "heim": "Los Angeles Rams",
-   "gast": "Kansas City Chiefs",
-   "sender": [
-    {
-     "name": "NFL Game Pass",
-     "art": "pay",
-     "info": "über DAZN"
-    }
-   ],
-   "bestaetigt": false
   },
   {
    "anstoss": "2026-12-06T19:00:00+01:00",
@@ -206,12 +191,12 @@
    "gast": "San Francisco 49ers",
    "sender": [
     {
-     "name": "NFL Game Pass",
-     "art": "pay",
-     "info": "über DAZN"
+     "name": "RTL",
+     "art": "free",
+     "info": ""
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-06T19:00:00+01:00",
@@ -296,12 +281,12 @@
    "gast": "Buffalo Bills",
    "sender": [
     {
-     "name": "NFL Game Pass",
-     "art": "pay",
-     "info": "über DAZN"
+     "name": "RTL",
+     "art": "free",
+     "info": ""
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-07T02:20:00+01:00",
@@ -311,9 +296,14 @@
    "gast": "Houston Texans",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "RTL",
+     "art": "free",
+     "info": ""
+    },
+    {
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Sky Sport"
     }
    ],
    "bestaetigt": false
@@ -326,9 +316,14 @@
    "gast": "Dallas Cowboys",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "RTL",
+     "art": "free",
+     "info": ""
+    },
+    {
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Sky Sport"
     }
    ],
    "bestaetigt": false
@@ -958,7 +953,7 @@
    ]
   },
   "nfl": {
-   "stand": "nach Woche 12 (ohne Montagsspiel Panthers–Buccaneers)",
+   "stand": "nach Woche 12",
    "divisionen": [
     {
      "name": "AFC East",
@@ -1187,19 +1182,19 @@
      "teams": [
       {
        "team": "Carolina Panthers",
-       "s": 5,
+       "s": 6,
        "n": 5,
        "u": 0,
-       "pf": 254,
-       "pa": 269
+       "pf": 292,
+       "pa": 289
       },
       {
        "team": "Tampa Bay Buccaneers",
        "s": 3,
-       "n": 7,
+       "n": 8,
        "u": 0,
-       "pf": 223,
-       "pa": 209
+       "pf": 243,
+       "pa": 247
       },
       {
        "team": "Atlanta Falcons",
