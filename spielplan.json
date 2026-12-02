@@ -1,26 +1,6 @@
 {
- "aktualisiert": "2026-12-01T07:24:40+01:00",
+ "aktualisiert": "2026-12-02T07:25:28+01:00",
  "bayern": [
-  {
-   "anstoss": "2026-12-01T20:45:00+01:00",
-   "wettbewerb": "DFB-Pokal",
-   "runde": "Achtelfinale",
-   "heim": "FC Bayern",
-   "gast": "Hertha BSC",
-   "sender": [
-    {
-     "name": "RTL",
-     "art": "free",
-     "info": ""
-    },
-    {
-     "name": "Sky",
-     "art": "pay",
-     "info": ""
-    }
-   ],
-   "bestaetigt": true
-  },
   {
    "anstoss": "2026-12-04T20:30:00+01:00",
    "wettbewerb": "Bundesliga",
@@ -91,6 +71,41 @@
    "wettbewerb": "Bundesliga",
    "runde": "15. Spieltag",
    "heim": "Borussia Mönchengladbach",
+   "gast": "FC Bayern",
+   "sender": [
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Topspiel"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2027-01-13T20:30:00+01:00",
+   "wettbewerb": "Bundesliga",
+   "runde": "16. Spieltag",
+   "heim": "FC Bayern",
+   "gast": "Bayer Leverkusen",
+   "sender": [
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Einzelspiel"
+    },
+    {
+     "name": "DAZN",
+     "art": "pay",
+     "info": "nur Konferenz"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2027-01-16T18:30:00+01:00",
+   "wettbewerb": "Bundesliga",
+   "runde": "17. Spieltag",
+   "heim": "Eintracht Frankfurt",
    "gast": "FC Bayern",
    "sender": [
     {
@@ -324,6 +339,231 @@
      "name": "Sky",
      "art": "pay",
      "info": "Sky Sport"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-11T02:15:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "New England Patriots",
+   "gast": "Minnesota Vikings",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-13T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "Baltimore Ravens",
+   "gast": "Tampa Bay Buccaneers",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-13T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "Carolina Panthers",
+   "gast": "New Orleans Saints",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-13T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "Cleveland Browns",
+   "gast": "Atlanta Falcons",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-13T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "Detroit Lions",
+   "gast": "Tennessee Titans",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-13T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "Miami Dolphins",
+   "gast": "Chicago Bears",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-13T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "New York Jets",
+   "gast": "Denver Broncos",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-13T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "Philadelphia Eagles",
+   "gast": "Indianapolis Colts",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-13T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "Washington Commanders",
+   "gast": "Houston Texans",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-13T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "Cincinnati Bengals",
+   "gast": "Kansas City Chiefs",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-13T22:05:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "Las Vegas Raiders",
+   "gast": "Los Angeles Chargers",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-13T22:25:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "Seattle Seahawks",
+   "gast": "New York Giants",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-13T22:25:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "San Francisco 49ers",
+   "gast": "Los Angeles Rams",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-14T02:20:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "Green Bay Packers",
+   "gast": "Buffalo Bills",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-15T02:15:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "Jacksonville Jaguars",
+   "gast": "Pittsburgh Steelers",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
     }
    ],
    "bestaetigt": false
