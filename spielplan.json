@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-03T07:24:14+01:00",
+ "aktualisiert": "2026-12-04T07:24:42+01:00",
  "bayern": [
   {
    "anstoss": "2026-12-04T20:30:00+01:00",
@@ -115,29 +115,59 @@
     }
    ],
    "bestaetigt": false
-  }
- ],
- "nfl": [
+  },
   {
-   "anstoss": "2026-12-04T02:15:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 13",
-   "heim": "Los Angeles Rams",
-   "gast": "Kansas City Chiefs",
+   "anstoss": "2027-01-20T21:00:00+01:00",
+   "wettbewerb": "Champions League",
+   "runde": "Ligaphase, 7. Spieltag",
+   "heim": "Manchester United",
+   "gast": "FC Bayern",
    "sender": [
     {
-     "name": "RTL",
-     "art": "free",
+     "name": "DAZN",
+     "art": "pay",
      "info": ""
-    },
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2027-01-23T15:30:00+01:00",
+   "wettbewerb": "Bundesliga",
+   "runde": "18. Spieltag",
+   "heim": "VfB Stuttgart",
+   "gast": "FC Bayern",
+   "sender": [
     {
      "name": "Sky",
      "art": "pay",
-     "info": "Sky Sport"
+     "info": "Einzelspiel"
+    },
+    {
+     "name": "DAZN",
+     "art": "pay",
+     "info": "nur Konferenz"
     }
    ],
-   "bestaetigt": true
+   "bestaetigt": false
   },
+  {
+   "anstoss": "2027-01-27T21:00:00+01:00",
+   "wettbewerb": "Champions League",
+   "runde": "Ligaphase, 8. Spieltag",
+   "heim": "FC Bayern",
+   "gast": "Real Betis",
+   "sender": [
+    {
+     "name": "DAZN",
+     "art": "pay",
+     "info": ""
+    }
+   ],
+   "bestaetigt": false
+  }
+ ],
+ "nfl": [
   {
    "anstoss": "2026-12-06T19:00:00+01:00",
    "wettbewerb": "NFL",
@@ -146,12 +176,17 @@
    "gast": "Detroit Lions",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "RTL+",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Premium-Abo, nur Stream"
+    },
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-06T19:00:00+01:00",
@@ -161,12 +196,12 @@
    "gast": "Jacksonville Jaguars",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Sky Sport 1"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-06T19:00:00+01:00",
@@ -176,12 +211,12 @@
    "gast": "Cincinnati Bengals",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-06T19:00:00+01:00",
@@ -191,12 +226,12 @@
    "gast": "Green Bay Packers",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-06T19:00:00+01:00",
@@ -209,6 +244,11 @@
      "name": "RTL",
      "art": "free",
      "info": ""
+    },
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Konferenz & NFL RedZone"
     }
    ],
    "bestaetigt": true
@@ -221,12 +261,12 @@
    "gast": "Los Angeles Chargers",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-06T19:00:00+01:00",
@@ -236,12 +276,12 @@
    "gast": "Washington Commanders",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-06T22:05:00+01:00",
@@ -251,12 +291,12 @@
    "gast": "Philadelphia Eagles",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-06T22:05:00+01:00",
@@ -266,12 +306,12 @@
    "gast": "Miami Dolphins",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-06T22:25:00+01:00",
@@ -281,12 +321,12 @@
    "gast": "Carolina Panthers",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Sky Sport 1"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-06T22:25:00+01:00",
@@ -299,6 +339,11 @@
      "name": "RTL",
      "art": "free",
      "info": ""
+    },
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Konferenz & NFL RedZone"
     }
    ],
    "bestaetigt": true
@@ -318,10 +363,10 @@
     {
      "name": "Sky",
      "art": "pay",
-     "info": "Sky Sport"
+     "info": "Sky Sport NFL & Top Event"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-08T02:15:00+01:00",
@@ -338,10 +383,10 @@
     {
      "name": "Sky",
      "art": "pay",
-     "info": "Sky Sport"
+     "info": "Sky Sport NFL & Top Event"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-11T02:15:00+01:00",
@@ -1193,7 +1238,7 @@
    ]
   },
   "nfl": {
-   "stand": "nach Woche 12",
+   "stand": "nach Woche 12 und dem Donnerstagsspiel der Woche 13",
    "divisionen": [
     {
      "name": "AFC East",
@@ -1310,20 +1355,20 @@
      "name": "AFC West",
      "teams": [
       {
+       "team": "Kansas City Chiefs",
+       "s": 9,
+       "n": 3,
+       "u": 0,
+       "pf": 298,
+       "pa": 186
+      },
+      {
        "team": "Denver Broncos",
        "s": 8,
        "n": 3,
        "u": 0,
        "pf": 241,
        "pa": 237
-      },
-      {
-       "team": "Kansas City Chiefs",
-       "s": 8,
-       "n": 3,
-       "u": 0,
-       "pf": 281,
-       "pa": 176
       },
       {
        "team": "Las Vegas Raiders",
@@ -1468,10 +1513,10 @@
       {
        "team": "Los Angeles Rams",
        "s": 7,
-       "n": 4,
+       "n": 5,
        "u": 0,
-       "pf": 274,
-       "pa": 200
+       "pf": 284,
+       "pa": 217
       },
       {
        "team": "Seattle Seahawks",
