@@ -1,21 +1,6 @@
 {
- "aktualisiert": "2026-12-04T07:24:42+01:00",
+ "aktualisiert": "2026-12-05T07:35:00+01:00",
  "bayern": [
-  {
-   "anstoss": "2026-12-04T20:30:00+01:00",
-   "wettbewerb": "Bundesliga",
-   "runde": "12. Spieltag",
-   "heim": "FC Bayern",
-   "gast": "SC Paderborn 07",
-   "sender": [
-    {
-     "name": "Sky",
-     "art": "pay",
-     "info": "Freitagsspiel"
-    }
-   ],
-   "bestaetigt": false
-  },
   {
    "anstoss": "2026-12-08T21:00:00+01:00",
    "wettbewerb": "Champions League",
@@ -616,10 +601,22 @@
  ],
  "tabellen": {
   "bundesliga": {
-   "stand": "nach dem 11. Spieltag",
+   "stand": "nach dem 11. Spieltag und dem Freitagsspiel des 12. Spieltags",
    "zeilen": [
     {
      "platz": 1,
+     "team": "FC Bayern",
+     "sp": 12,
+     "s": 7,
+     "u": 5,
+     "n": 0,
+     "tore": 31,
+     "gegen": 10,
+     "diff": 21,
+     "pkt": 26
+    },
+    {
+     "platz": 2,
      "team": "Borussia Dortmund",
      "sp": 11,
      "s": 7,
@@ -629,18 +626,6 @@
      "gegen": 9,
      "diff": 9,
      "pkt": 24
-    },
-    {
-     "platz": 2,
-     "team": "FC Bayern",
-     "sp": 11,
-     "s": 6,
-     "u": 5,
-     "n": 0,
-     "tore": 30,
-     "gegen": 10,
-     "diff": 20,
-     "pkt": 23
     },
     {
      "platz": 3,
@@ -741,13 +726,13 @@
     {
      "platz": 11,
      "team": "SC Paderborn 07",
-     "sp": 11,
+     "sp": 12,
      "s": 3,
      "u": 4,
-     "n": 4,
+     "n": 5,
      "tore": 16,
-     "gegen": 16,
-     "diff": 0,
+     "gegen": 17,
+     "diff": -1,
      "pkt": 13
     },
     {
