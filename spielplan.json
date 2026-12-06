@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-05T07:35:00+01:00",
+ "aktualisiert": "2026-12-06T07:26:00+01:00",
  "bayern": [
   {
    "anstoss": "2026-12-08T21:00:00+01:00",
@@ -381,9 +381,9 @@
    "gast": "Minnesota Vikings",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Sky Sport NFL"
     }
    ],
    "bestaetigt": false
@@ -576,9 +576,9 @@
    "gast": "Buffalo Bills",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Sky Sport NFL"
     }
    ],
    "bestaetigt": false
@@ -601,7 +601,7 @@
  ],
  "tabellen": {
   "bundesliga": {
-   "stand": "nach dem 11. Spieltag und dem Freitagsspiel des 12. Spieltags",
+   "stand": "nach dem 12. Spieltag (ohne Sonntagsspiele)",
    "zeilen": [
     {
      "platz": 1,
@@ -617,6 +617,30 @@
     },
     {
      "platz": 2,
+     "team": "Bayer Leverkusen",
+     "sp": 12,
+     "s": 8,
+     "u": 1,
+     "n": 3,
+     "tore": 29,
+     "gegen": 19,
+     "diff": 10,
+     "pkt": 25
+    },
+    {
+     "platz": 3,
+     "team": "SC Freiburg",
+     "sp": 12,
+     "s": 7,
+     "u": 3,
+     "n": 2,
+     "tore": 24,
+     "gegen": 13,
+     "diff": 11,
+     "pkt": 24
+    },
+    {
+     "platz": 4,
      "team": "Borussia Dortmund",
      "sp": 11,
      "s": 7,
@@ -628,79 +652,79 @@
      "pkt": 24
     },
     {
-     "platz": 3,
-     "team": "SC Freiburg",
-     "sp": 11,
-     "s": 7,
-     "u": 2,
-     "n": 2,
-     "tore": 23,
-     "gegen": 12,
-     "diff": 11,
-     "pkt": 23
-    },
-    {
-     "platz": 4,
-     "team": "RB Leipzig",
-     "sp": 11,
-     "s": 7,
-     "u": 1,
-     "n": 3,
-     "tore": 34,
-     "gegen": 16,
-     "diff": 18,
-     "pkt": 22
-    },
-    {
      "platz": 5,
-     "team": "Bayer Leverkusen",
-     "sp": 11,
+     "team": "RB Leipzig",
+     "sp": 12,
      "s": 7,
      "u": 1,
-     "n": 3,
-     "tore": 26,
-     "gegen": 18,
-     "diff": 8,
+     "n": 4,
+     "tore": 35,
+     "gegen": 19,
+     "diff": 16,
      "pkt": 22
     },
     {
      "platz": 6,
      "team": "Werder Bremen",
-     "sp": 11,
+     "sp": 12,
      "s": 5,
      "u": 4,
-     "n": 2,
-     "tore": 24,
-     "gegen": 18,
-     "diff": 6,
+     "n": 3,
+     "tore": 25,
+     "gegen": 20,
+     "diff": 5,
      "pkt": 19
     },
     {
      "platz": 7,
      "team": "Eintracht Frankfurt",
-     "sp": 11,
-     "s": 4,
+     "sp": 12,
+     "s": 5,
      "u": 4,
      "n": 3,
-     "tore": 18,
-     "gegen": 22,
-     "diff": -4,
-     "pkt": 16
+     "tore": 20,
+     "gegen": 23,
+     "diff": -3,
+     "pkt": 19
     },
     {
      "platz": 8,
      "team": "FC Augsburg",
-     "sp": 11,
-     "s": 4,
+     "sp": 12,
+     "s": 5,
      "u": 3,
      "n": 4,
-     "tore": 27,
+     "tore": 29,
      "gegen": 21,
-     "diff": 6,
-     "pkt": 15
+     "diff": 8,
+     "pkt": 18
     },
     {
      "platz": 9,
+     "team": "1. FSV Mainz 05",
+     "sp": 12,
+     "s": 5,
+     "u": 1,
+     "n": 6,
+     "tore": 24,
+     "gegen": 24,
+     "diff": 0,
+     "pkt": 16
+    },
+    {
+     "platz": 10,
+     "team": "Hamburger SV",
+     "sp": 12,
+     "s": 5,
+     "u": 1,
+     "n": 6,
+     "tore": 12,
+     "gegen": 25,
+     "diff": -13,
+     "pkt": 16
+    },
+    {
+     "platz": 11,
      "team": "VfB Stuttgart",
      "sp": 11,
      "s": 4,
@@ -712,20 +736,8 @@
      "pkt": 14
     },
     {
-     "platz": 10,
+     "platz": 12,
      "team": "1. FC Köln",
-     "sp": 11,
-     "s": 3,
-     "u": 4,
-     "n": 4,
-     "tore": 16,
-     "gegen": 15,
-     "diff": 1,
-     "pkt": 13
-    },
-    {
-     "platz": 11,
-     "team": "SC Paderborn 07",
      "sp": 12,
      "s": 3,
      "u": 4,
@@ -737,18 +749,30 @@
     },
     {
      "platz": 12,
-     "team": "1. FSV Mainz 05",
-     "sp": 11,
-     "s": 4,
-     "u": 1,
-     "n": 6,
-     "tore": 21,
-     "gegen": 23,
-     "diff": -2,
+     "team": "SC Paderborn 07",
+     "sp": 12,
+     "s": 3,
+     "u": 4,
+     "n": 5,
+     "tore": 16,
+     "gegen": 17,
+     "diff": -1,
      "pkt": 13
     },
     {
-     "platz": 13,
+     "platz": 14,
+     "team": "TSG Hoffenheim",
+     "sp": 12,
+     "s": 4,
+     "u": 1,
+     "n": 7,
+     "tore": 17,
+     "gegen": 23,
+     "diff": -6,
+     "pkt": 13
+    },
+    {
+     "platz": 15,
      "team": "SV Elversberg",
      "sp": 11,
      "s": 4,
@@ -758,30 +782,6 @@
      "gegen": 24,
      "diff": -7,
      "pkt": 13
-    },
-    {
-     "platz": 14,
-     "team": "Hamburger SV",
-     "sp": 11,
-     "s": 4,
-     "u": 1,
-     "n": 6,
-     "tore": 10,
-     "gegen": 24,
-     "diff": -14,
-     "pkt": 13
-    },
-    {
-     "platz": 15,
-     "team": "TSG Hoffenheim",
-     "sp": 11,
-     "s": 4,
-     "u": 0,
-     "n": 7,
-     "tore": 16,
-     "gegen": 22,
-     "diff": -6,
-     "pkt": 12
     },
     {
      "platz": 16,
@@ -798,25 +798,25 @@
     {
      "platz": 17,
      "team": "1. FC Union Berlin",
-     "sp": 11,
+     "sp": 12,
      "s": 1,
      "u": 4,
-     "n": 6,
-     "tore": 9,
-     "gegen": 28,
-     "diff": -19,
+     "n": 7,
+     "tore": 10,
+     "gegen": 30,
+     "diff": -20,
      "pkt": 7
     },
     {
      "platz": 18,
      "team": "Borussia Mönchengladbach",
-     "sp": 11,
+     "sp": 12,
      "s": 1,
      "u": 2,
-     "n": 8,
-     "tore": 15,
-     "gegen": 29,
-     "diff": -14,
+     "n": 9,
+     "tore": 16,
+     "gegen": 32,
+     "diff": -16,
      "pkt": 5
     }
    ]
