@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-07T07:25:00+01:00",
+ "aktualisiert": "2026-12-08T07:50:00+01:00",
  "bayern": [
   {
    "anstoss": "2026-12-08T21:00:00+01:00",
@@ -154,11 +154,11 @@
  ],
  "nfl": [
   {
-   "anstoss": "2026-12-08T02:15:00+01:00",
+   "anstoss": "2026-12-11T02:15:00+01:00",
    "wettbewerb": "NFL",
-   "runde": "Woche 13",
-   "heim": "Seattle Seahawks",
-   "gast": "Dallas Cowboys",
+   "runde": "Woche 14",
+   "heim": "New England Patriots",
+   "gast": "Minnesota Vikings",
    "sender": [
     {
      "name": "RTL",
@@ -168,25 +168,10 @@
     {
      "name": "Sky",
      "art": "pay",
-     "info": "Sky Sport NFL & Top Event"
-    }
-   ],
-   "bestaetigt": true
-  },
-  {
-   "anstoss": "2026-12-11T02:15:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 14",
-   "heim": "New England Patriots",
-   "gast": "Minnesota Vikings",
-   "sender": [
-    {
-     "name": "Sky",
-     "art": "pay",
      "info": "Sky Sport NFL"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-13T19:00:00+01:00",
@@ -196,12 +181,12 @@
    "gast": "Tampa Bay Buccaneers",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-13T19:00:00+01:00",
@@ -211,12 +196,12 @@
    "gast": "New Orleans Saints",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-13T19:00:00+01:00",
@@ -226,12 +211,12 @@
    "gast": "Atlanta Falcons",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-13T19:00:00+01:00",
@@ -239,6 +224,196 @@
    "runde": "Woche 14",
    "heim": "Detroit Lions",
    "gast": "Tennessee Titans",
+   "sender": [
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Einzelspiel"
+    }
+   ],
+   "bestaetigt": true
+  },
+  {
+   "anstoss": "2026-12-13T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "Miami Dolphins",
+   "gast": "Chicago Bears",
+   "sender": [
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Konferenz & NFL RedZone"
+    }
+   ],
+   "bestaetigt": true
+  },
+  {
+   "anstoss": "2026-12-13T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "New York Jets",
+   "gast": "Denver Broncos",
+   "sender": [
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Konferenz & NFL RedZone"
+    }
+   ],
+   "bestaetigt": true
+  },
+  {
+   "anstoss": "2026-12-13T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "Philadelphia Eagles",
+   "gast": "Indianapolis Colts",
+   "sender": [
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Konferenz & NFL RedZone"
+    }
+   ],
+   "bestaetigt": true
+  },
+  {
+   "anstoss": "2026-12-13T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "Washington Commanders",
+   "gast": "Houston Texans",
+   "sender": [
+    {
+     "name": "RTL+",
+     "art": "pay",
+     "info": "Premium-Abo, nur Stream"
+    },
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Konferenz & NFL RedZone"
+    }
+   ],
+   "bestaetigt": true
+  },
+  {
+   "anstoss": "2026-12-13T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "Cincinnati Bengals",
+   "gast": "Kansas City Chiefs",
+   "sender": [
+    {
+     "name": "RTL",
+     "art": "free",
+     "info": ""
+    },
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Konferenz & NFL RedZone"
+    }
+   ],
+   "bestaetigt": true
+  },
+  {
+   "anstoss": "2026-12-13T22:05:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "Las Vegas Raiders",
+   "gast": "Los Angeles Chargers",
+   "sender": [
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Konferenz & NFL RedZone"
+    }
+   ],
+   "bestaetigt": true
+  },
+  {
+   "anstoss": "2026-12-13T22:25:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "Seattle Seahawks",
+   "gast": "New York Giants",
+   "sender": [
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Einzelspiel"
+    }
+   ],
+   "bestaetigt": true
+  },
+  {
+   "anstoss": "2026-12-13T22:25:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "San Francisco 49ers",
+   "gast": "Los Angeles Rams",
+   "sender": [
+    {
+     "name": "RTL",
+     "art": "free",
+     "info": ""
+    },
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Konferenz & NFL RedZone"
+    }
+   ],
+   "bestaetigt": true
+  },
+  {
+   "anstoss": "2026-12-14T02:20:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "Green Bay Packers",
+   "gast": "Buffalo Bills",
+   "sender": [
+    {
+     "name": "RTL",
+     "art": "free",
+     "info": ""
+    },
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Sky Sport NFL"
+    }
+   ],
+   "bestaetigt": true
+  },
+  {
+   "anstoss": "2026-12-15T02:15:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 14",
+   "heim": "Jacksonville Jaguars",
+   "gast": "Pittsburgh Steelers",
+   "sender": [
+    {
+     "name": "RTL",
+     "art": "free",
+     "info": ""
+    },
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Einzelspiel"
+    }
+   ],
+   "bestaetigt": true
+  },
+  {
+   "anstoss": "2026-12-18T02:15:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 15",
+   "heim": "Los Angeles Chargers",
+   "gast": "San Francisco 49ers",
    "sender": [
     {
      "name": "NFL Game Pass",
@@ -249,10 +424,25 @@
    "bestaetigt": false
   },
   {
-   "anstoss": "2026-12-13T19:00:00+01:00",
+   "anstoss": "2026-12-19T23:00:00+01:00",
    "wettbewerb": "NFL",
-   "runde": "Woche 14",
-   "heim": "Miami Dolphins",
+   "runde": "Woche 15",
+   "heim": "Philadelphia Eagles",
+   "gast": "Seattle Seahawks",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-20T02:20:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 15",
+   "heim": "Buffalo Bills",
    "gast": "Chicago Bears",
    "sender": [
     {
@@ -264,11 +454,11 @@
    "bestaetigt": false
   },
   {
-   "anstoss": "2026-12-13T19:00:00+01:00",
+   "anstoss": "2026-12-20T19:00:00+01:00",
    "wettbewerb": "NFL",
-   "runde": "Woche 14",
-   "heim": "New York Jets",
-   "gast": "Denver Broncos",
+   "runde": "Woche 15",
+   "heim": "Green Bay Packers",
+   "gast": "Miami Dolphins",
    "sender": [
     {
      "name": "NFL Game Pass",
@@ -279,10 +469,10 @@
    "bestaetigt": false
   },
   {
-   "anstoss": "2026-12-13T19:00:00+01:00",
+   "anstoss": "2026-12-20T19:00:00+01:00",
    "wettbewerb": "NFL",
-   "runde": "Woche 14",
-   "heim": "Philadelphia Eagles",
+   "runde": "Woche 15",
+   "heim": "Tennessee Titans",
    "gast": "Indianapolis Colts",
    "sender": [
     {
@@ -294,11 +484,56 @@
    "bestaetigt": false
   },
   {
-   "anstoss": "2026-12-13T19:00:00+01:00",
+   "anstoss": "2026-12-20T19:00:00+01:00",
    "wettbewerb": "NFL",
-   "runde": "Woche 14",
+   "runde": "Woche 15",
+   "heim": "New York Giants",
+   "gast": "Cleveland Browns",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-20T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 15",
+   "heim": "Pittsburgh Steelers",
+   "gast": "Baltimore Ravens",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-20T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 15",
+   "heim": "Tampa Bay Buccaneers",
+   "gast": "New Orleans Saints",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-20T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 15",
    "heim": "Washington Commanders",
-   "gast": "Houston Texans",
+   "gast": "Atlanta Falcons",
    "sender": [
     {
      "name": "NFL Game Pass",
@@ -309,11 +544,11 @@
    "bestaetigt": false
   },
   {
-   "anstoss": "2026-12-13T19:00:00+01:00",
+   "anstoss": "2026-12-20T19:00:00+01:00",
    "wettbewerb": "NFL",
-   "runde": "Woche 14",
-   "heim": "Cincinnati Bengals",
-   "gast": "Kansas City Chiefs",
+   "runde": "Woche 15",
+   "heim": "Carolina Panthers",
+   "gast": "Cincinnati Bengals",
    "sender": [
     {
      "name": "NFL Game Pass",
@@ -324,11 +559,41 @@
    "bestaetigt": false
   },
   {
-   "anstoss": "2026-12-13T22:05:00+01:00",
+   "anstoss": "2026-12-20T19:00:00+01:00",
    "wettbewerb": "NFL",
-   "runde": "Woche 14",
+   "runde": "Woche 15",
+   "heim": "Houston Texans",
+   "gast": "Jacksonville Jaguars",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-20T22:05:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 15",
+   "heim": "Arizona Cardinals",
+   "gast": "New York Jets",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-20T22:25:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 15",
    "heim": "Las Vegas Raiders",
-   "gast": "Los Angeles Chargers",
+   "gast": "Denver Broncos",
    "sender": [
     {
      "name": "NFL Game Pass",
@@ -339,11 +604,11 @@
    "bestaetigt": false
   },
   {
-   "anstoss": "2026-12-13T22:25:00+01:00",
+   "anstoss": "2026-12-20T22:25:00+01:00",
    "wettbewerb": "NFL",
-   "runde": "Woche 14",
-   "heim": "Seattle Seahawks",
-   "gast": "New York Giants",
+   "runde": "Woche 15",
+   "heim": "Los Angeles Rams",
+   "gast": "Dallas Cowboys",
    "sender": [
     {
      "name": "NFL Game Pass",
@@ -354,11 +619,11 @@
    "bestaetigt": false
   },
   {
-   "anstoss": "2026-12-13T22:25:00+01:00",
+   "anstoss": "2026-12-21T02:20:00+01:00",
    "wettbewerb": "NFL",
-   "runde": "Woche 14",
-   "heim": "San Francisco 49ers",
-   "gast": "Los Angeles Rams",
+   "runde": "Woche 15",
+   "heim": "Minnesota Vikings",
+   "gast": "Detroit Lions",
    "sender": [
     {
      "name": "NFL Game Pass",
@@ -369,26 +634,11 @@
    "bestaetigt": false
   },
   {
-   "anstoss": "2026-12-14T02:20:00+01:00",
+   "anstoss": "2026-12-22T02:15:00+01:00",
    "wettbewerb": "NFL",
-   "runde": "Woche 14",
-   "heim": "Green Bay Packers",
-   "gast": "Buffalo Bills",
-   "sender": [
-    {
-     "name": "Sky",
-     "art": "pay",
-     "info": "Sky Sport NFL"
-    }
-   ],
-   "bestaetigt": false
-  },
-  {
-   "anstoss": "2026-12-15T02:15:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 14",
-   "heim": "Jacksonville Jaguars",
-   "gast": "Pittsburgh Steelers",
+   "runde": "Woche 15",
+   "heim": "Kansas City Chiefs",
+   "gast": "New England Patriots",
    "sender": [
     {
      "name": "NFL Game Pass",
@@ -1023,7 +1273,7 @@
    ]
   },
   "nfl": {
-   "stand": "nach Woche 13 (ohne Montagsspiel Cowboys – Seahawks)",
+   "stand": "nach Woche 13",
    "divisionen": [
     {
      "name": "AFC East",
@@ -1066,20 +1316,20 @@
      "name": "AFC North",
      "teams": [
       {
-       "team": "Cincinnati Bengals",
-       "s": 8,
-       "n": 4,
-       "u": 0,
-       "pf": 327,
-       "pa": 251
-      },
-      {
        "team": "Pittsburgh Steelers",
        "s": 8,
        "n": 4,
        "u": 0,
        "pf": 254,
        "pa": 216
+      },
+      {
+       "team": "Cincinnati Bengals",
+       "s": 8,
+       "n": 4,
+       "u": 0,
+       "pf": 327,
+       "pa": 251
       },
       {
        "team": "Cleveland Browns",
@@ -1140,20 +1390,20 @@
      "name": "AFC West",
      "teams": [
       {
-       "team": "Kansas City Chiefs",
-       "s": 9,
-       "n": 3,
-       "u": 0,
-       "pf": 298,
-       "pa": 186
-      },
-      {
        "team": "Denver Broncos",
        "s": 9,
        "n": 3,
        "u": 0,
        "pf": 282,
        "pa": 247
+      },
+      {
+       "team": "Kansas City Chiefs",
+       "s": 9,
+       "n": 3,
+       "u": 0,
+       "pf": 298,
+       "pa": 186
       },
       {
        "team": "Las Vegas Raiders",
@@ -1195,10 +1445,10 @@
       {
        "team": "Dallas Cowboys",
        "s": 5,
-       "n": 7,
+       "n": 8,
        "u": 0,
-       "pf": 375,
-       "pa": 351
+       "pf": 385,
+       "pa": 387
       },
       {
        "team": "Philadelphia Eagles",
@@ -1296,20 +1546,20 @@
        "pa": 246
       },
       {
+       "team": "Seattle Seahawks",
+       "s": 7,
+       "n": 5,
+       "u": 0,
+       "pf": 276,
+       "pa": 205
+      },
+      {
        "team": "Los Angeles Rams",
        "s": 7,
        "n": 5,
        "u": 0,
        "pf": 284,
        "pa": 217
-      },
-      {
-       "team": "Seattle Seahawks",
-       "s": 6,
-       "n": 5,
-       "u": 0,
-       "pf": 240,
-       "pa": 195
       },
       {
        "team": "Arizona Cardinals",
