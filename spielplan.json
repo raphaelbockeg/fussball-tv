@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-09T07:25:00+01:00",
+ "aktualisiert": "2026-12-10T07:40:00+01:00",
  "bayern": [
   {
    "anstoss": "2026-12-13T17:30:00+01:00",
@@ -857,27 +857,27 @@
    ]
   },
   "championsLeague": {
-   "stand": "nach dem 6. Spieltag (ohne Mittwochsspiele)",
+   "stand": "nach dem 6. Spieltag",
    "zeilen": [
     {
      "platz": 1,
+     "team": "Real Madrid",
+     "sp": 6,
+     "s": 6,
+     "u": 0,
+     "n": 0,
+     "tore": 22,
+     "gegen": 10,
+     "pkt": 18
+    },
+    {
+     "platz": 2,
      "team": "FC Barcelona",
      "sp": 6,
      "s": 5,
      "u": 0,
      "n": 1,
      "tore": 20,
-     "gegen": 8,
-     "pkt": 15
-    },
-    {
-     "platz": 2,
-     "team": "Real Madrid",
-     "sp": 5,
-     "s": 5,
-     "u": 0,
-     "n": 0,
-     "tore": 18,
      "gegen": 8,
      "pkt": 15
     },
@@ -895,46 +895,46 @@
     {
      "platz": 4,
      "team": "Como 1907",
-     "sp": 5,
+     "sp": 6,
      "s": 4,
-     "u": 0,
+     "u": 1,
      "n": 1,
      "tore": 20,
      "gegen": 6,
-     "pkt": 12
+     "pkt": 13
     },
     {
      "platz": 5,
-     "team": "FC Liverpool",
-     "sp": 5,
-     "s": 4,
-     "u": 0,
-     "n": 1,
-     "tore": 17,
-     "gegen": 10,
-     "pkt": 12
-    },
-    {
-     "platz": 6,
      "team": "Real Betis",
-     "sp": 5,
+     "sp": 6,
      "s": 4,
-     "u": 0,
+     "u": 1,
      "n": 1,
      "tore": 10,
      "gegen": 6,
-     "pkt": 12
+     "pkt": 13
+    },
+    {
+     "platz": 6,
+     "team": "Borussia Dortmund",
+     "sp": 6,
+     "s": 4,
+     "u": 1,
+     "n": 1,
+     "tore": 10,
+     "gegen": 7,
+     "pkt": 13
     },
     {
      "platz": 7,
-     "team": "FC Arsenal",
-     "sp": 5,
-     "s": 3,
-     "u": 2,
-     "n": 0,
-     "tore": 9,
-     "gegen": 4,
-     "pkt": 11
+     "team": "FC Liverpool",
+     "sp": 6,
+     "s": 4,
+     "u": 0,
+     "n": 2,
+     "tore": 18,
+     "gegen": 12,
+     "pkt": 12
     },
     {
      "platz": 8,
@@ -949,6 +949,17 @@
     },
     {
      "platz": 9,
+     "team": "FC Arsenal",
+     "sp": 6,
+     "s": 3,
+     "u": 2,
+     "n": 1,
+     "tore": 11,
+     "gegen": 8,
+     "pkt": 11
+    },
+    {
+     "platz": 10,
      "team": "Aston Villa",
      "sp": 6,
      "s": 3,
@@ -959,7 +970,7 @@
      "pkt": 10
     },
     {
-     "platz": 10,
+     "platz": 11,
      "team": "Manchester City",
      "sp": 6,
      "s": 3,
@@ -967,17 +978,6 @@
      "n": 2,
      "tore": 15,
      "gegen": 11,
-     "pkt": 10
-    },
-    {
-     "platz": 11,
-     "team": "Borussia Dortmund",
-     "sp": 5,
-     "s": 3,
-     "u": 1,
-     "n": 1,
-     "tore": 8,
-     "gegen": 6,
      "pkt": 10
     },
     {
@@ -994,16 +994,27 @@
     {
      "platz": 13,
      "team": "Inter Mailand",
-     "sp": 5,
+     "sp": 6,
      "s": 3,
      "u": 0,
-     "n": 2,
-     "tore": 10,
-     "gegen": 6,
+     "n": 3,
+     "tore": 11,
+     "gegen": 8,
      "pkt": 9
     },
     {
      "platz": 14,
+     "team": "FC Porto",
+     "sp": 6,
+     "s": 3,
+     "u": 0,
+     "n": 3,
+     "tore": 9,
+     "gegen": 8,
+     "pkt": 9
+    },
+    {
+     "platz": 15,
      "team": "FC Brügge",
      "sp": 6,
      "s": 3,
@@ -1014,7 +1025,7 @@
      "pkt": 9
     },
     {
-     "platz": 15,
+     "platz": 16,
      "team": "FC Villarreal",
      "sp": 6,
      "s": 3,
@@ -1025,7 +1036,18 @@
      "pkt": 9
     },
     {
-     "platz": 16,
+     "platz": 17,
+     "team": "Fenerbahçe",
+     "sp": 6,
+     "s": 2,
+     "u": 3,
+     "n": 1,
+     "tore": 9,
+     "gegen": 13,
+     "pkt": 9
+    },
+    {
+     "platz": 18,
      "team": "FC Bayern",
      "sp": 6,
      "s": 2,
@@ -1036,7 +1058,18 @@
      "pkt": 8
     },
     {
-     "platz": 17,
+     "platz": 19,
+     "team": "Atlético Madrid",
+     "sp": 6,
+     "s": 2,
+     "u": 2,
+     "n": 2,
+     "tore": 7,
+     "gegen": 6,
+     "pkt": 8
+    },
+    {
+     "platz": 20,
      "team": "Manchester United",
      "sp": 6,
      "s": 2,
@@ -1047,40 +1080,40 @@
      "pkt": 8
     },
     {
-     "platz": 18,
-     "team": "Fenerbahçe",
-     "sp": 5,
-     "s": 2,
-     "u": 2,
-     "n": 1,
-     "tore": 7,
-     "gegen": 11,
-     "pkt": 8
-    },
-    {
-     "platz": 19,
-     "team": "VfB Stuttgart",
-     "sp": 5,
+     "platz": 21,
+     "team": "Schachtar Donezk",
+     "sp": 6,
      "s": 2,
      "u": 1,
-     "n": 2,
+     "n": 3,
      "tore": 7,
-     "gegen": 6,
-     "pkt": 7
-    },
-    {
-     "platz": 20,
-     "team": "Atlético Madrid",
-     "sp": 5,
-     "s": 2,
-     "u": 1,
-     "n": 2,
-     "tore": 6,
      "gegen": 5,
      "pkt": 7
     },
     {
-     "platz": 21,
+     "platz": 22,
+     "team": "LASK",
+     "sp": 6,
+     "s": 2,
+     "u": 1,
+     "n": 3,
+     "tore": 12,
+     "gegen": 12,
+     "pkt": 7
+    },
+    {
+     "platz": 23,
+     "team": "VfB Stuttgart",
+     "sp": 6,
+     "s": 2,
+     "u": 1,
+     "n": 3,
+     "tore": 7,
+     "gegen": 7,
+     "pkt": 7
+    },
+    {
+     "platz": 24,
      "team": "Viking Stavanger",
      "sp": 6,
      "s": 2,
@@ -1091,7 +1124,7 @@
      "pkt": 7
     },
     {
-     "platz": 22,
+     "platz": 25,
      "team": "SSC Neapel",
      "sp": 6,
      "s": 2,
@@ -1102,7 +1135,7 @@
      "pkt": 7
     },
     {
-     "platz": 23,
+     "platz": 26,
      "team": "RB Leipzig",
      "sp": 6,
      "s": 2,
@@ -1113,18 +1146,29 @@
      "pkt": 7
     },
     {
-     "platz": 24,
-     "team": "Bodø/Glimt",
-     "sp": 5,
+     "platz": 27,
+     "team": "OSC Lille",
+     "sp": 6,
      "s": 2,
      "u": 1,
-     "n": 2,
-     "tore": 5,
-     "gegen": 9,
+     "n": 3,
+     "tore": 7,
+     "gegen": 11,
      "pkt": 7
     },
     {
-     "platz": 25,
+     "platz": 28,
+     "team": "Bodø/Glimt",
+     "sp": 6,
+     "s": 2,
+     "u": 1,
+     "n": 3,
+     "tore": 5,
+     "gegen": 13,
+     "pkt": 7
+    },
+    {
+     "platz": 29,
      "team": "AS Rom",
      "sp": 6,
      "s": 1,
@@ -1135,40 +1179,29 @@
      "pkt": 6
     },
     {
-     "platz": 26,
-     "team": "LASK",
-     "sp": 5,
+     "platz": 30,
+     "team": "RC Lens",
+     "sp": 6,
      "s": 2,
      "u": 0,
-     "n": 3,
-     "tore": 10,
-     "gegen": 10,
+     "n": 4,
+     "tore": 9,
+     "gegen": 19,
      "pkt": 6
     },
     {
-     "platz": 27,
-     "team": "FC Porto",
-     "sp": 5,
-     "s": 2,
-     "u": 0,
-     "n": 3,
-     "tore": 7,
-     "gegen": 7,
-     "pkt": 6
-    },
-    {
-     "platz": 28,
-     "team": "Schachtar Donezk",
-     "sp": 5,
+     "platz": 31,
+     "team": "PSV Eindhoven",
+     "sp": 6,
      "s": 1,
-     "u": 1,
+     "u": 2,
      "n": 3,
-     "tore": 4,
-     "gegen": 5,
-     "pkt": 4
+     "tore": 5,
+     "gegen": 10,
+     "pkt": 5
     },
     {
-     "platz": 29,
+     "platz": 32,
      "team": "Slavia Prag",
      "sp": 6,
      "s": 1,
@@ -1179,29 +1212,7 @@
      "pkt": 4
     },
     {
-     "platz": 30,
-     "team": "OSC Lille",
-     "sp": 5,
-     "s": 1,
-     "u": 1,
-     "n": 3,
-     "tore": 6,
-     "gegen": 11,
-     "pkt": 4
-    },
-    {
-     "platz": 31,
-     "team": "PSV Eindhoven",
-     "sp": 5,
-     "s": 1,
-     "u": 1,
-     "n": 3,
-     "tore": 4,
-     "gegen": 9,
-     "pkt": 4
-    },
-    {
-     "platz": 32,
+     "platz": 33,
      "team": "AEK Athen",
      "sp": 6,
      "s": 1,
@@ -1212,7 +1223,7 @@
      "pkt": 4
     },
     {
-     "platz": 33,
+     "platz": 34,
      "team": "Feyenoord",
      "sp": 6,
      "s": 1,
@@ -1223,7 +1234,7 @@
      "pkt": 3
     },
     {
-     "platz": 34,
+     "platz": 35,
      "team": "Sabah FK",
      "sp": 6,
      "s": 1,
@@ -1234,25 +1245,14 @@
      "pkt": 3
     },
     {
-     "platz": 35,
-     "team": "RC Lens",
-     "sp": 5,
-     "s": 1,
-     "u": 0,
-     "n": 4,
-     "tore": 5,
-     "gegen": 19,
-     "pkt": 3
-    },
-    {
      "platz": 36,
      "team": "Slovan Bratislava",
-     "sp": 5,
+     "sp": 6,
      "s": 0,
      "u": 0,
-     "n": 5,
+     "n": 6,
      "tore": 1,
-     "gegen": 19,
+     "gegen": 22,
      "pkt": 0
     }
    ]
