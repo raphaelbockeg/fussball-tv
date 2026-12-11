@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-10T07:40:00+01:00",
+ "aktualisiert": "2026-12-11T07:24:00+01:00",
  "bayern": [
   {
    "anstoss": "2026-12-13T17:30:00+01:00",
@@ -138,26 +138,6 @@
   }
  ],
  "nfl": [
-  {
-   "anstoss": "2026-12-11T02:15:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 14",
-   "heim": "New England Patriots",
-   "gast": "Minnesota Vikings",
-   "sender": [
-    {
-     "name": "RTL",
-     "art": "free",
-     "info": ""
-    },
-    {
-     "name": "Sky",
-     "art": "pay",
-     "info": "Sky Sport NFL"
-    }
-   ],
-   "bestaetigt": true
-  },
   {
    "anstoss": "2026-12-13T19:00:00+01:00",
    "wettbewerb": "NFL",
@@ -1258,7 +1238,7 @@
    ]
   },
   "nfl": {
-   "stand": "nach Woche 13",
+   "stand": "nach Woche 13 und dem Donnerstagsspiel der Woche 14",
    "divisionen": [
     {
      "name": "AFC East",
@@ -1274,10 +1254,10 @@
       {
        "team": "New England Patriots",
        "s": 7,
-       "n": 5,
+       "n": 6,
        "u": 0,
-       "pf": 282,
-       "pa": 276
+       "pf": 291,
+       "pa": 286
       },
       {
        "team": "New York Jets",
@@ -1457,20 +1437,20 @@
        "pa": 241
       },
       {
+       "team": "Minnesota Vikings",
+       "s": 10,
+       "n": 3,
+       "u": 0,
+       "pf": 254,
+       "pa": 201
+      },
+      {
        "team": "Detroit Lions",
        "s": 9,
        "n": 3,
        "u": 0,
        "pf": 343,
        "pa": 271
-      },
-      {
-       "team": "Minnesota Vikings",
-       "s": 9,
-       "n": 3,
-       "u": 0,
-       "pf": 244,
-       "pa": 192
       },
       {
        "team": "Green Bay Packers",
