@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-11T07:24:00+01:00",
+ "aktualisiert": "2026-12-12T07:27:00+01:00",
  "bayern": [
   {
    "anstoss": "2026-12-13T17:30:00+01:00",
@@ -381,12 +381,17 @@
    "gast": "San Francisco 49ers",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "RTL",
+     "art": "free",
+     "info": ""
+    },
+    {
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Sky Sport NFL & Sky Sport Top Event"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-19T23:00:00+01:00",
@@ -591,12 +596,17 @@
    "gast": "Detroit Lions",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "RTL",
+     "art": "free",
+     "info": ""
+    },
+    {
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Sky Sport NFL & Sky Sport Top Event"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-22T02:15:00+01:00",
@@ -606,17 +616,22 @@
    "gast": "New England Patriots",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "RTL",
+     "art": "free",
+     "info": ""
+    },
+    {
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Sky Sport NFL & Sky Sport Top Event"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   }
  ],
  "tabellen": {
   "bundesliga": {
-   "stand": "nach dem 12. Spieltag",
+   "stand": "nach dem 12. Spieltag und dem Freitagsspiel des 13. Spieltags",
    "zeilen": [
     {
      "platz": 1,
@@ -741,13 +756,13 @@
     {
      "platz": 11,
      "team": "Hamburger SV",
-     "sp": 12,
+     "sp": 13,
      "s": 5,
      "u": 1,
-     "n": 6,
-     "tore": 12,
-     "gegen": 25,
-     "diff": -13,
+     "n": 7,
+     "tore": 13,
+     "gegen": 28,
+     "diff": -15,
      "pkt": 16
     },
     {
@@ -801,14 +816,14 @@
     {
      "platz": 16,
      "team": "FC Schalke 04",
-     "sp": 12,
-     "s": 1,
+     "sp": 13,
+     "s": 2,
      "u": 4,
      "n": 7,
-     "tore": 6,
-     "gegen": 20,
-     "diff": -14,
-     "pkt": 7
+     "tore": 9,
+     "gegen": 21,
+     "diff": -12,
+     "pkt": 10
     },
     {
      "platz": 17,
