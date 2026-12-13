@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-12T07:27:00+01:00",
+ "aktualisiert": "2026-12-13T07:24:00+01:00",
  "bayern": [
   {
    "anstoss": "2026-12-13T17:30:00+01:00",
@@ -631,19 +631,19 @@
  ],
  "tabellen": {
   "bundesliga": {
-   "stand": "nach dem 12. Spieltag und dem Freitagsspiel des 13. Spieltags",
+   "stand": "nach den Freitags- und Samstagsspielen des 13. Spieltags",
    "zeilen": [
     {
      "platz": 1,
      "team": "Borussia Dortmund",
-     "sp": 12,
-     "s": 8,
+     "sp": 13,
+     "s": 9,
      "u": 3,
      "n": 1,
-     "tore": 19,
-     "gegen": 9,
-     "diff": 10,
-     "pkt": 27
+     "tore": 23,
+     "gegen": 11,
+     "diff": 12,
+     "pkt": 30
     },
     {
      "platz": 2,
@@ -684,17 +684,29 @@
     {
      "platz": 5,
      "team": "RB Leipzig",
-     "sp": 12,
+     "sp": 13,
      "s": 7,
      "u": 1,
-     "n": 4,
-     "tore": 35,
-     "gegen": 19,
-     "diff": 16,
+     "n": 5,
+     "tore": 36,
+     "gegen": 23,
+     "diff": 13,
      "pkt": 22
     },
     {
      "platz": 6,
+     "team": "Eintracht Frankfurt",
+     "sp": 13,
+     "s": 5,
+     "u": 5,
+     "n": 3,
+     "tore": 22,
+     "gegen": 25,
+     "diff": -3,
+     "pkt": 20
+    },
+    {
+     "platz": 7,
      "team": "Werder Bremen",
      "sp": 12,
      "s": 5,
@@ -706,31 +718,55 @@
      "pkt": 19
     },
     {
-     "platz": 7,
-     "team": "Eintracht Frankfurt",
-     "sp": 12,
-     "s": 5,
-     "u": 4,
-     "n": 3,
-     "tore": 20,
-     "gegen": 23,
-     "diff": -3,
+     "platz": 8,
+     "team": "SV Elversberg",
+     "sp": 13,
+     "s": 6,
+     "u": 1,
+     "n": 6,
+     "tore": 26,
+     "gegen": 27,
+     "diff": -1,
      "pkt": 19
     },
     {
-     "platz": 8,
+     "platz": 9,
      "team": "FC Augsburg",
-     "sp": 12,
+     "sp": 13,
      "s": 5,
      "u": 3,
-     "n": 4,
-     "tore": 29,
-     "gegen": 21,
-     "diff": 8,
+     "n": 5,
+     "tore": 31,
+     "gegen": 25,
+     "diff": 6,
      "pkt": 18
     },
     {
-     "platz": 9,
+     "platz": 10,
+     "team": "VfB Stuttgart",
+     "sp": 13,
+     "s": 5,
+     "u": 2,
+     "n": 6,
+     "tore": 21,
+     "gegen": 23,
+     "diff": -2,
+     "pkt": 17
+    },
+    {
+     "platz": 11,
+     "team": "1. FC Köln",
+     "sp": 13,
+     "s": 4,
+     "u": 4,
+     "n": 5,
+     "tore": 20,
+     "gegen": 18,
+     "diff": 2,
+     "pkt": 16
+    },
+    {
+     "platz": 12,
      "team": "1. FSV Mainz 05",
      "sp": 12,
      "s": 5,
@@ -742,19 +778,7 @@
      "pkt": 16
     },
     {
-     "platz": 10,
-     "team": "SV Elversberg",
-     "sp": 12,
-     "s": 5,
-     "u": 1,
-     "n": 6,
-     "tore": 22,
-     "gegen": 26,
-     "diff": -4,
-     "pkt": 16
-    },
-    {
-     "platz": 11,
+     "platz": 13,
      "team": "Hamburger SV",
      "sp": 13,
      "s": 5,
@@ -766,39 +790,15 @@
      "pkt": 16
     },
     {
-     "platz": 12,
-     "team": "VfB Stuttgart",
-     "sp": 12,
-     "s": 4,
-     "u": 2,
-     "n": 6,
-     "tore": 19,
-     "gegen": 22,
-     "diff": -3,
-     "pkt": 14
-    },
-    {
-     "platz": 13,
-     "team": "1. FC Köln",
-     "sp": 12,
-     "s": 3,
-     "u": 4,
-     "n": 5,
-     "tore": 16,
-     "gegen": 17,
-     "diff": -1,
-     "pkt": 13
-    },
-    {
-     "platz": 13,
+     "platz": 14,
      "team": "SC Paderborn 07",
-     "sp": 12,
+     "sp": 13,
      "s": 3,
      "u": 4,
-     "n": 5,
-     "tore": 16,
-     "gegen": 17,
-     "diff": -1,
+     "n": 6,
+     "tore": 17,
+     "gegen": 21,
+     "diff": -4,
      "pkt": 13
     },
     {
@@ -828,26 +828,26 @@
     {
      "platz": 17,
      "team": "1. FC Union Berlin",
-     "sp": 12,
+     "sp": 13,
      "s": 1,
      "u": 4,
-     "n": 7,
-     "tore": 10,
-     "gegen": 30,
-     "diff": -20,
+     "n": 8,
+     "tore": 11,
+     "gegen": 32,
+     "diff": -21,
      "pkt": 7
     },
     {
      "platz": 18,
      "team": "Borussia Mönchengladbach",
-     "sp": 12,
+     "sp": 13,
      "s": 1,
-     "u": 2,
+     "u": 3,
      "n": 9,
-     "tore": 16,
-     "gegen": 32,
+     "tore": 18,
+     "gegen": 34,
      "diff": -16,
-     "pkt": 5
+     "pkt": 6
     }
    ]
   },
