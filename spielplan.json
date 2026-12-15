@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-14T07:26:00+01:00",
+ "aktualisiert": "2026-12-15T07:28:21+01:00",
  "bayern": [
   {
    "anstoss": "2026-12-18T20:30:00+01:00",
@@ -34,7 +34,7 @@
      "info": "Topspiel"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2027-01-13T20:30:00+01:00",
@@ -54,7 +54,7 @@
      "info": "nur Konferenz"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2027-01-16T18:30:00+01:00",
@@ -69,7 +69,7 @@
      "info": "Topspiel"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2027-01-20T21:00:00+01:00",
@@ -84,7 +84,7 @@
      "info": ""
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2027-01-23T15:30:00+01:00",
@@ -104,7 +104,7 @@
      "info": "nur Konferenz"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2027-01-27T21:00:00+01:00",
@@ -119,30 +119,10 @@
      "info": ""
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   }
  ],
  "nfl": [
-  {
-   "anstoss": "2026-12-15T02:15:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 14",
-   "heim": "Jacksonville Jaguars",
-   "gast": "Pittsburgh Steelers",
-   "sender": [
-    {
-     "name": "RTL",
-     "art": "free",
-     "info": ""
-    },
-    {
-     "name": "Sky",
-     "art": "pay",
-     "info": "Einzelspiel"
-    }
-   ],
-   "bestaetigt": true
-  },
   {
    "anstoss": "2026-12-18T02:15:00+01:00",
    "wettbewerb": "NFL",
@@ -201,12 +181,12 @@
    "gast": "Miami Dolphins",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-20T19:00:00+01:00",
@@ -216,12 +196,12 @@
    "gast": "Indianapolis Colts",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-20T19:00:00+01:00",
@@ -231,12 +211,17 @@
    "gast": "Cleveland Browns",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "RTL+",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Premium-Abo, nur Stream"
+    },
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-20T19:00:00+01:00",
@@ -246,12 +231,12 @@
    "gast": "Baltimore Ravens",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-20T19:00:00+01:00",
@@ -261,12 +246,12 @@
    "gast": "New Orleans Saints",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-20T19:00:00+01:00",
@@ -276,12 +261,12 @@
    "gast": "Atlanta Falcons",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-20T19:00:00+01:00",
@@ -291,12 +276,17 @@
    "gast": "Cincinnati Bengals",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "RTL",
+     "art": "free",
+     "info": ""
+    },
+    {
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-20T19:00:00+01:00",
@@ -306,12 +296,12 @@
    "gast": "Jacksonville Jaguars",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Einzelspiel"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-20T22:05:00+01:00",
@@ -321,12 +311,12 @@
    "gast": "New York Jets",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-20T22:25:00+01:00",
@@ -336,12 +326,12 @@
    "gast": "Denver Broncos",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Einzelspiel"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-20T22:25:00+01:00",
@@ -351,12 +341,17 @@
    "gast": "Dallas Cowboys",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "RTL",
+     "art": "free",
+     "info": ""
+    },
+    {
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-21T02:20:00+01:00",
@@ -394,6 +389,261 @@
      "name": "Sky",
      "art": "pay",
      "info": "Sky Sport NFL & Sky Sport Top Event"
+    }
+   ],
+   "bestaetigt": true
+  },
+  {
+   "anstoss": "2026-12-25T02:15:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 16",
+   "heim": "Philadelphia Eagles",
+   "gast": "Houston Texans",
+   "sender": [
+    {
+     "name": "RTL",
+     "art": "free",
+     "info": ""
+    },
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": ""
+    }
+   ],
+   "bestaetigt": true
+  },
+  {
+   "anstoss": "2026-12-25T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 16",
+   "heim": "Chicago Bears",
+   "gast": "Green Bay Packers",
+   "sender": [
+    {
+     "name": "Netflix",
+     "art": "pay",
+     "info": ""
+    },
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": true
+  },
+  {
+   "anstoss": "2026-12-25T22:30:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 16",
+   "heim": "Denver Broncos",
+   "gast": "Buffalo Bills",
+   "sender": [
+    {
+     "name": "Netflix",
+     "art": "pay",
+     "info": ""
+    },
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": true
+  },
+  {
+   "anstoss": "2026-12-26T02:15:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 16",
+   "heim": "Seattle Seahawks",
+   "gast": "Los Angeles Rams",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-26T22:30:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 16",
+   "heim": "Indianapolis Colts",
+   "gast": "Cincinnati Bengals",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-27T02:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 16",
+   "heim": "Minnesota Vikings",
+   "gast": "Washington Commanders",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-27T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 16",
+   "heim": "Atlanta Falcons",
+   "gast": "Tampa Bay Buccaneers",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-27T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 16",
+   "heim": "Baltimore Ravens",
+   "gast": "Cleveland Browns",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-27T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 16",
+   "heim": "Miami Dolphins",
+   "gast": "Los Angeles Chargers",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-27T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 16",
+   "heim": "New Orleans Saints",
+   "gast": "Arizona Cardinals",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-27T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 16",
+   "heim": "New York Jets",
+   "gast": "New England Patriots",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-27T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 16",
+   "heim": "Pittsburgh Steelers",
+   "gast": "Carolina Panthers",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-27T22:05:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 16",
+   "heim": "Las Vegas Raiders",
+   "gast": "Tennessee Titans",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-27T22:25:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 16",
+   "heim": "Kansas City Chiefs",
+   "gast": "San Francisco 49ers",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2026-12-28T02:20:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 16",
+   "heim": "Dallas Cowboys",
+   "gast": "Jacksonville Jaguars",
+   "sender": [
+    {
+     "name": "RTL",
+     "art": "free",
+     "info": ""
+    }
+   ],
+   "bestaetigt": true
+  },
+  {
+   "anstoss": "2026-12-29T02:15:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 16",
+   "heim": "Detroit Lions",
+   "gast": "New York Giants",
+   "sender": [
+    {
+     "name": "RTL",
+     "art": "free",
+     "info": ""
     }
    ],
    "bestaetigt": true
@@ -1023,7 +1273,7 @@
    ]
   },
   "nfl": {
-   "stand": "nach Woche 14 (ohne das Montagsspiel)",
+   "stand": "nach Woche 14",
    "divisionen": [
     {
      "name": "AFC East",
@@ -1074,20 +1324,20 @@
        "pa": 271
       },
       {
-       "team": "Pittsburgh Steelers",
-       "s": 8,
-       "n": 4,
-       "u": 0,
-       "pf": 254,
-       "pa": 216
-      },
-      {
        "team": "Cleveland Browns",
        "s": 8,
        "n": 5,
        "u": 0,
        "pf": 255,
        "pa": 259
+      },
+      {
+       "team": "Pittsburgh Steelers",
+       "s": 8,
+       "n": 5,
+       "u": 0,
+       "pf": 263,
+       "pa": 243
       },
       {
        "team": "Baltimore Ravens",
@@ -1104,11 +1354,11 @@
      "teams": [
       {
        "team": "Jacksonville Jaguars",
-       "s": 8,
+       "s": 9,
        "n": 4,
        "u": 0,
-       "pf": 333,
-       "pa": 214
+       "pf": 360,
+       "pa": 223
       },
       {
        "team": "Houston Texans",
