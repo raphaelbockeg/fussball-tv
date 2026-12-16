@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-15T07:28:21+01:00",
+ "aktualisiert": "2026-12-16T07:28:10+01:00",
  "bayern": [
   {
    "anstoss": "2026-12-18T20:30:00+01:00",
@@ -156,7 +156,7 @@
      "info": "über DAZN"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-20T02:20:00+01:00",
@@ -171,7 +171,7 @@
      "info": "über DAZN"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-20T19:00:00+01:00",
@@ -298,7 +298,7 @@
     {
      "name": "Sky",
      "art": "pay",
-     "info": "Einzelspiel"
+     "info": "Sky Sport 1"
     }
    ],
    "bestaetigt": true
@@ -328,7 +328,7 @@
     {
      "name": "Sky",
      "art": "pay",
-     "info": "Einzelspiel"
+     "info": "Sky Sport 1"
     }
    ],
    "bestaetigt": true
@@ -408,7 +408,7 @@
     {
      "name": "Sky",
      "art": "pay",
-     "info": ""
+     "info": "Sky Sport NFL & Sky Sport Top Event"
     }
    ],
    "bestaetigt": true
@@ -466,7 +466,7 @@
      "info": "über DAZN"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-26T22:30:00+01:00",
