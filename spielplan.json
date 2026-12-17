@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16T07:28:10+01:00",
+ "aktualisiert": "2026-12-17T07:28:08+01:00",
  "bayern": [
   {
    "anstoss": "2026-12-18T20:30:00+01:00",
@@ -117,6 +117,31 @@
      "name": "DAZN",
      "art": "pay",
      "info": ""
+    }
+   ],
+   "bestaetigt": true
+  },
+  {
+   "anstoss": "2027-02-03T20:45:00+01:00",
+   "wettbewerb": "DFB-Pokal",
+   "runde": "Viertelfinale",
+   "heim": "FC Augsburg",
+   "gast": "FC Bayern",
+   "sender": [
+    {
+     "name": "RTL",
+     "art": "free",
+     "info": ""
+    },
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": ""
+    },
+    {
+     "name": "RTL+",
+     "art": "pay",
+     "info": "Premium-Abo, nur Stream"
     }
    ],
    "bestaetigt": true
@@ -466,7 +491,7 @@
      "info": "über DAZN"
     }
    ],
-   "bestaetigt": true
+   "bestaetigt": false
   },
   {
    "anstoss": "2026-12-26T22:30:00+01:00",
