@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-17T07:28:08+01:00",
+ "aktualisiert": "2026-12-18T07:25:25+01:00",
  "bayern": [
   {
    "anstoss": "2026-12-18T20:30:00+01:00",
@@ -148,26 +148,6 @@
   }
  ],
  "nfl": [
-  {
-   "anstoss": "2026-12-18T02:15:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 15",
-   "heim": "Los Angeles Chargers",
-   "gast": "San Francisco 49ers",
-   "sender": [
-    {
-     "name": "RTL",
-     "art": "free",
-     "info": ""
-    },
-    {
-     "name": "Sky",
-     "art": "pay",
-     "info": "Sky Sport NFL & Sky Sport Top Event"
-    }
-   ],
-   "bestaetigt": true
-  },
   {
    "anstoss": "2026-12-19T23:00:00+01:00",
    "wettbewerb": "NFL",
@@ -1298,7 +1278,7 @@
    ]
   },
   "nfl": {
-   "stand": "nach Woche 14",
+   "stand": "nach Woche 14 und dem Donnerstagsspiel der Woche 15",
    "divisionen": [
     {
      "name": "AFC East",
@@ -1441,10 +1421,10 @@
       {
        "team": "Los Angeles Chargers",
        "s": 2,
-       "n": 11,
+       "n": 12,
        "u": 0,
-       "pf": 231,
-       "pa": 339
+       "pf": 252,
+       "pa": 370
       }
      ]
     },
@@ -1564,11 +1544,11 @@
      "teams": [
       {
        "team": "San Francisco 49ers",
-       "s": 12,
+       "s": 13,
        "n": 1,
        "u": 0,
-       "pf": 396,
-       "pa": 258
+       "pf": 427,
+       "pa": 279
       },
       {
        "team": "Seattle Seahawks",
