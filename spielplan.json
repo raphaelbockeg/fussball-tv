@@ -1,26 +1,6 @@
 {
- "aktualisiert": "2026-12-18T07:25:25+01:00",
+ "aktualisiert": "2026-12-19T07:24:39+01:00",
  "bayern": [
-  {
-   "anstoss": "2026-12-18T20:30:00+01:00",
-   "wettbewerb": "Bundesliga",
-   "runde": "14. Spieltag",
-   "heim": "FC Bayern",
-   "gast": "Werder Bremen",
-   "sender": [
-    {
-     "name": "Sky",
-     "art": "pay",
-     "info": "Freitagsspiel"
-    },
-    {
-     "name": "SAT.1",
-     "art": "free",
-     "info": ""
-    }
-   ],
-   "bestaetigt": true
-  },
   {
    "anstoss": "2027-01-09T18:30:00+01:00",
    "wettbewerb": "Bundesliga",
@@ -120,6 +100,21 @@
     }
    ],
    "bestaetigt": true
+  },
+  {
+   "anstoss": "2027-01-30T18:30:00+01:00",
+   "wettbewerb": "Bundesliga",
+   "runde": "19. Spieltag",
+   "heim": "FC Bayern",
+   "gast": "FC Schalke 04",
+   "sender": [
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Topspiel"
+    }
+   ],
+   "bestaetigt": false
   },
   {
    "anstoss": "2027-02-03T20:45:00+01:00",
@@ -471,7 +466,7 @@
      "info": "über DAZN"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-26T22:30:00+01:00",
@@ -656,7 +651,7 @@
  ],
  "tabellen": {
   "bundesliga": {
-   "stand": "nach dem 13. Spieltag",
+   "stand": "nach dem 13. Spieltag und dem Freitagsspiel des 14. Spieltags",
    "zeilen": [
     {
      "platz": 1,
@@ -672,6 +667,18 @@
     },
     {
      "platz": 2,
+     "team": "FC Bayern",
+     "sp": 14,
+     "s": 8,
+     "u": 5,
+     "n": 1,
+     "tore": 34,
+     "gegen": 13,
+     "diff": 21,
+     "pkt": 29
+    },
+    {
+     "platz": 3,
      "team": "Bayer Leverkusen",
      "sp": 13,
      "s": 9,
@@ -683,7 +690,7 @@
      "pkt": 28
     },
     {
-     "platz": 3,
+     "platz": 4,
      "team": "SC Freiburg",
      "sp": 13,
      "s": 8,
@@ -693,18 +700,6 @@
      "gegen": 14,
      "diff": 14,
      "pkt": 27
-    },
-    {
-     "platz": 4,
-     "team": "FC Bayern",
-     "sp": 13,
-     "s": 7,
-     "u": 5,
-     "n": 1,
-     "tore": 32,
-     "gegen": 13,
-     "diff": 19,
-     "pkt": 26
     },
     {
      "platz": 5,
@@ -733,13 +728,13 @@
     {
      "platz": 7,
      "team": "Werder Bremen",
-     "sp": 13,
+     "sp": 14,
      "s": 5,
      "u": 4,
-     "n": 4,
+     "n": 5,
      "tore": 25,
-     "gegen": 23,
-     "diff": 2,
+     "gegen": 25,
+     "diff": 0,
      "pkt": 19
     },
     {
