@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T07:24:39+01:00",
+ "aktualisiert": "2026-12-20T07:26:24+01:00",
  "bayern": [
   {
    "anstoss": "2027-01-09T18:30:00+01:00",
@@ -114,7 +114,7 @@
      "info": "Topspiel"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2027-02-03T20:45:00+01:00",
@@ -140,39 +140,64 @@
     }
    ],
    "bestaetigt": true
+  },
+  {
+   "anstoss": "2027-02-07T15:30:00+01:00",
+   "wettbewerb": "Bundesliga",
+   "runde": "20. Spieltag",
+   "heim": "FC Bayern",
+   "gast": "SV Elversberg",
+   "sender": [
+    {
+     "name": "DAZN",
+     "art": "pay",
+     "info": ""
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2027-02-13T15:30:00+01:00",
+   "wettbewerb": "Bundesliga",
+   "runde": "21. Spieltag",
+   "heim": "1. FC Union Berlin",
+   "gast": "FC Bayern",
+   "sender": [
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Einzelspiel"
+    },
+    {
+     "name": "DAZN",
+     "art": "pay",
+     "info": "nur Konferenz"
+    }
+   ],
+   "bestaetigt": true
+  },
+  {
+   "anstoss": "2027-02-20T15:30:00+01:00",
+   "wettbewerb": "Bundesliga",
+   "runde": "22. Spieltag",
+   "heim": "FC Bayern",
+   "gast": "FC Augsburg",
+   "sender": [
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Einzelspiel"
+    },
+    {
+     "name": "DAZN",
+     "art": "pay",
+     "info": "nur Konferenz"
+    }
+   ],
+   "bestaetigt": true
   }
  ],
  "nfl": [
-  {
-   "anstoss": "2026-12-19T23:00:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 15",
-   "heim": "Philadelphia Eagles",
-   "gast": "Seattle Seahawks",
-   "sender": [
-    {
-     "name": "NFL Game Pass",
-     "art": "pay",
-     "info": "über DAZN"
-    }
-   ],
-   "bestaetigt": true
-  },
-  {
-   "anstoss": "2026-12-20T02:20:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 15",
-   "heim": "Buffalo Bills",
-   "gast": "Chicago Bears",
-   "sender": [
-    {
-     "name": "NFL Game Pass",
-     "art": "pay",
-     "info": "über DAZN"
-    }
-   ],
-   "bestaetigt": true
-  },
   {
    "anstoss": "2026-12-20T19:00:00+01:00",
    "wettbewerb": "NFL",
@@ -651,22 +676,34 @@
  ],
  "tabellen": {
   "bundesliga": {
-   "stand": "nach dem 13. Spieltag und dem Freitagsspiel des 14. Spieltags",
+   "stand": "nach dem 14. Spieltag (ohne Sonntagsspiele)",
    "zeilen": [
     {
      "platz": 1,
-     "team": "Borussia Dortmund",
-     "sp": 13,
-     "s": 9,
-     "u": 3,
-     "n": 1,
-     "tore": 23,
-     "gegen": 11,
-     "diff": 12,
-     "pkt": 30
+     "team": "Bayer Leverkusen",
+     "sp": 14,
+     "s": 10,
+     "u": 1,
+     "n": 3,
+     "tore": 36,
+     "gegen": 20,
+     "diff": 16,
+     "pkt": 31
     },
     {
      "platz": 2,
+     "team": "Borussia Dortmund",
+     "sp": 14,
+     "s": 9,
+     "u": 3,
+     "n": 2,
+     "tore": 23,
+     "gegen": 13,
+     "diff": 10,
+     "pkt": 30
+    },
+    {
+     "platz": 3,
      "team": "FC Bayern",
      "sp": 14,
      "s": 8,
@@ -676,18 +713,6 @@
      "gegen": 13,
      "diff": 21,
      "pkt": 29
-    },
-    {
-     "platz": 3,
-     "team": "Bayer Leverkusen",
-     "sp": 13,
-     "s": 9,
-     "u": 1,
-     "n": 3,
-     "tore": 32,
-     "gegen": 19,
-     "diff": 13,
-     "pkt": 28
     },
     {
      "platz": 4,
@@ -704,29 +729,53 @@
     {
      "platz": 5,
      "team": "RB Leipzig",
-     "sp": 13,
-     "s": 7,
+     "sp": 14,
+     "s": 8,
      "u": 1,
      "n": 5,
-     "tore": 36,
+     "tore": 38,
      "gegen": 23,
-     "diff": 13,
-     "pkt": 22
+     "diff": 15,
+     "pkt": 25
     },
     {
      "platz": 6,
-     "team": "Eintracht Frankfurt",
-     "sp": 13,
-     "s": 5,
-     "u": 5,
-     "n": 3,
-     "tore": 22,
-     "gegen": 25,
-     "diff": -3,
-     "pkt": 20
+     "team": "FC Augsburg",
+     "sp": 14,
+     "s": 6,
+     "u": 3,
+     "n": 5,
+     "tore": 34,
+     "gegen": 27,
+     "diff": 7,
+     "pkt": 21
     },
     {
      "platz": 7,
+     "team": "SV Elversberg",
+     "sp": 14,
+     "s": 6,
+     "u": 2,
+     "n": 6,
+     "tore": 27,
+     "gegen": 28,
+     "diff": -1,
+     "pkt": 20
+    },
+    {
+     "platz": 8,
+     "team": "Eintracht Frankfurt",
+     "sp": 14,
+     "s": 5,
+     "u": 5,
+     "n": 4,
+     "tore": 23,
+     "gegen": 29,
+     "diff": -6,
+     "pkt": 20
+    },
+    {
+     "platz": 9,
      "team": "Werder Bremen",
      "sp": 14,
      "s": 5,
@@ -738,31 +787,19 @@
      "pkt": 19
     },
     {
-     "platz": 8,
-     "team": "SV Elversberg",
-     "sp": 13,
-     "s": 6,
-     "u": 1,
-     "n": 6,
-     "tore": 26,
-     "gegen": 27,
-     "diff": -1,
-     "pkt": 19
-    },
-    {
-     "platz": 9,
-     "team": "FC Augsburg",
-     "sp": 13,
-     "s": 5,
-     "u": 3,
-     "n": 5,
-     "tore": 31,
-     "gegen": 25,
-     "diff": 6,
-     "pkt": 18
-    },
-    {
      "platz": 10,
+     "team": "1. FC Köln",
+     "sp": 14,
+     "s": 4,
+     "u": 5,
+     "n": 5,
+     "tore": 22,
+     "gegen": 20,
+     "diff": 2,
+     "pkt": 17
+    },
+    {
+     "platz": 11,
      "team": "VfB Stuttgart",
      "sp": 13,
      "s": 5,
@@ -774,31 +811,31 @@
      "pkt": 17
     },
     {
-     "platz": 11,
-     "team": "1. FC Köln",
-     "sp": 13,
-     "s": 4,
-     "u": 4,
-     "n": 5,
-     "tore": 20,
-     "gegen": 18,
-     "diff": 2,
-     "pkt": 16
-    },
-    {
      "platz": 12,
      "team": "1. FSV Mainz 05",
-     "sp": 13,
+     "sp": 14,
      "s": 5,
-     "u": 1,
+     "u": 2,
      "n": 7,
-     "tore": 25,
-     "gegen": 28,
+     "tore": 27,
+     "gegen": 30,
      "diff": -3,
-     "pkt": 16
+     "pkt": 17
     },
     {
      "platz": 13,
+     "team": "Hamburger SV",
+     "sp": 14,
+     "s": 5,
+     "u": 2,
+     "n": 7,
+     "tore": 14,
+     "gegen": 29,
+     "diff": -15,
+     "pkt": 17
+    },
+    {
+     "platz": 14,
      "team": "TSG Hoffenheim",
      "sp": 13,
      "s": 5,
@@ -810,27 +847,15 @@
      "pkt": 16
     },
     {
-     "platz": 14,
-     "team": "Hamburger SV",
-     "sp": 13,
-     "s": 5,
-     "u": 1,
-     "n": 7,
-     "tore": 13,
-     "gegen": 28,
-     "diff": -15,
-     "pkt": 16
-    },
-    {
      "platz": 15,
      "team": "SC Paderborn 07",
-     "sp": 13,
+     "sp": 14,
      "s": 3,
      "u": 4,
-     "n": 6,
-     "tore": 17,
-     "gegen": 21,
-     "diff": -4,
+     "n": 7,
+     "tore": 19,
+     "gegen": 24,
+     "diff": -5,
      "pkt": 13
     },
     {
@@ -1273,18 +1298,18 @@
    ]
   },
   "nfl": {
-   "stand": "nach Woche 14 und dem Donnerstagsspiel der Woche 15",
+   "stand": "nach Woche 14 und den Donnerstags- und Samstagsspielen der Woche 15",
    "divisionen": [
     {
      "name": "AFC East",
      "teams": [
       {
        "team": "Buffalo Bills",
-       "s": 11,
+       "s": 12,
        "n": 2,
        "u": 0,
-       "pf": 390,
-       "pa": 281
+       "pf": 424,
+       "pa": 309
       },
       {
        "team": "New England Patriots",
@@ -1453,10 +1478,10 @@
       {
        "team": "Philadelphia Eagles",
        "s": 4,
-       "n": 9,
+       "n": 10,
        "u": 0,
-       "pf": 244,
-       "pa": 341
+       "pf": 261,
+       "pa": 366
       }
      ]
     },
@@ -1466,10 +1491,10 @@
       {
        "team": "Chicago Bears",
        "s": 11,
-       "n": 2,
+       "n": 3,
        "u": 0,
-       "pf": 357,
-       "pa": 264
+       "pf": 385,
+       "pa": 298
       },
       {
        "team": "Detroit Lions",
@@ -1547,11 +1572,11 @@
       },
       {
        "team": "Seattle Seahawks",
-       "s": 8,
+       "s": 9,
        "n": 5,
        "u": 0,
-       "pf": 314,
-       "pa": 215
+       "pf": 339,
+       "pa": 232
       },
       {
        "team": "Los Angeles Rams",
