@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22T07:24:53+01:00",
+ "aktualisiert": "2026-12-23T07:24:52+01:00",
  "bayern": [
   {
    "anstoss": "2027-01-09T18:30:00+01:00",
@@ -311,12 +311,12 @@
    "gast": "Tampa Bay Buccaneers",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-27T19:00:00+01:00",
@@ -326,12 +326,12 @@
    "gast": "Cleveland Browns",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Sky Sport 1"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-27T19:00:00+01:00",
@@ -341,12 +341,12 @@
    "gast": "Los Angeles Chargers",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-27T19:00:00+01:00",
@@ -356,12 +356,12 @@
    "gast": "Arizona Cardinals",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-27T19:00:00+01:00",
@@ -371,12 +371,17 @@
    "gast": "New England Patriots",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "RTL+",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Premium-Abo, nur Stream"
+    },
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-27T19:00:00+01:00",
@@ -386,12 +391,17 @@
    "gast": "Carolina Panthers",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "RTL",
+     "art": "free",
+     "info": ""
+    },
+    {
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-27T22:05:00+01:00",
@@ -401,12 +411,12 @@
    "gast": "Tennessee Titans",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Sky Sport 1"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-27T22:25:00+01:00",
@@ -416,12 +426,17 @@
    "gast": "San Francisco 49ers",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "RTL",
+     "art": "free",
+     "info": ""
+    },
+    {
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Konferenz & NFL RedZone"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2026-12-28T02:20:00+01:00",
@@ -462,6 +477,246 @@
     }
    ],
    "bestaetigt": true
+  },
+  {
+   "anstoss": "2027-01-01T02:15:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 17",
+   "heim": "Cincinnati Bengals",
+   "gast": "Baltimore Ravens",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2027-01-02T22:30:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 17",
+   "heim": "Jacksonville Jaguars",
+   "gast": "Washington Commanders",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2027-01-03T02:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 17",
+   "heim": "Los Angeles Chargers",
+   "gast": "Kansas City Chiefs",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2027-01-03T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 17",
+   "heim": "Tampa Bay Buccaneers",
+   "gast": "Los Angeles Rams",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2027-01-03T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 17",
+   "heim": "Atlanta Falcons",
+   "gast": "New Orleans Saints",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2027-01-03T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 17",
+   "heim": "Carolina Panthers",
+   "gast": "Seattle Seahawks",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2027-01-03T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 17",
+   "heim": "Cleveland Browns",
+   "gast": "Indianapolis Colts",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2027-01-03T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 17",
+   "heim": "Dallas Cowboys",
+   "gast": "New York Giants",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2027-01-03T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 17",
+   "heim": "Miami Dolphins",
+   "gast": "Buffalo Bills",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2027-01-03T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 17",
+   "heim": "New York Jets",
+   "gast": "Minnesota Vikings",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2027-01-03T19:00:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 17",
+   "heim": "Tennessee Titans",
+   "gast": "Pittsburgh Steelers",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2027-01-03T22:05:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 17",
+   "heim": "Arizona Cardinals",
+   "gast": "Las Vegas Raiders",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2027-01-03T22:25:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 17",
+   "heim": "Chicago Bears",
+   "gast": "Detroit Lions",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2027-01-03T22:25:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 17",
+   "heim": "San Francisco 49ers",
+   "gast": "Philadelphia Eagles",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2027-01-04T02:20:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 17",
+   "heim": "New England Patriots",
+   "gast": "Denver Broncos",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
+  },
+  {
+   "anstoss": "2027-01-05T02:15:00+01:00",
+   "wettbewerb": "NFL",
+   "runde": "Woche 17",
+   "heim": "Green Bay Packers",
+   "gast": "Houston Texans",
+   "sender": [
+    {
+     "name": "NFL Game Pass",
+     "art": "pay",
+     "info": "über DAZN"
+    }
+   ],
+   "bestaetigt": false
   }
  ],
  "tabellen": {
