@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23T07:24:52+01:00",
+ "aktualisiert": "2026-12-24T07:40:00+01:00",
  "bayern": [
   {
    "anstoss": "2027-01-09T18:30:00+01:00",
@@ -154,7 +154,7 @@
      "info": ""
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2027-02-13T15:30:00+01:00",
@@ -531,6 +531,11 @@
    "gast": "Los Angeles Rams",
    "sender": [
     {
+     "name": "NITRO",
+     "art": "free",
+     "info": "Konferenz"
+    },
+    {
      "name": "NFL Game Pass",
      "art": "pay",
      "info": "über DAZN"
@@ -545,6 +550,11 @@
    "heim": "Atlanta Falcons",
    "gast": "New Orleans Saints",
    "sender": [
+    {
+     "name": "NITRO",
+     "art": "free",
+     "info": "Konferenz"
+    },
     {
      "name": "NFL Game Pass",
      "art": "pay",
@@ -561,6 +571,11 @@
    "gast": "Seattle Seahawks",
    "sender": [
     {
+     "name": "NITRO",
+     "art": "free",
+     "info": "Konferenz"
+    },
+    {
      "name": "NFL Game Pass",
      "art": "pay",
      "info": "über DAZN"
@@ -575,6 +590,11 @@
    "heim": "Cleveland Browns",
    "gast": "Indianapolis Colts",
    "sender": [
+    {
+     "name": "NITRO",
+     "art": "free",
+     "info": "Konferenz"
+    },
     {
      "name": "NFL Game Pass",
      "art": "pay",
@@ -591,6 +611,11 @@
    "gast": "New York Giants",
    "sender": [
     {
+     "name": "NITRO",
+     "art": "free",
+     "info": "Konferenz"
+    },
+    {
      "name": "NFL Game Pass",
      "art": "pay",
      "info": "über DAZN"
@@ -605,6 +630,11 @@
    "heim": "Miami Dolphins",
    "gast": "Buffalo Bills",
    "sender": [
+    {
+     "name": "NITRO",
+     "art": "free",
+     "info": "Konferenz"
+    },
     {
      "name": "NFL Game Pass",
      "art": "pay",
@@ -621,6 +651,11 @@
    "gast": "Minnesota Vikings",
    "sender": [
     {
+     "name": "NITRO",
+     "art": "free",
+     "info": "Konferenz"
+    },
+    {
      "name": "NFL Game Pass",
      "art": "pay",
      "info": "über DAZN"
@@ -635,6 +670,11 @@
    "heim": "Tennessee Titans",
    "gast": "Pittsburgh Steelers",
    "sender": [
+    {
+     "name": "NITRO",
+     "art": "free",
+     "info": "Konferenz"
+    },
     {
      "name": "NFL Game Pass",
      "art": "pay",
@@ -651,6 +691,11 @@
    "gast": "Las Vegas Raiders",
    "sender": [
     {
+     "name": "NITRO",
+     "art": "free",
+     "info": "Konferenz"
+    },
+    {
      "name": "NFL Game Pass",
      "art": "pay",
      "info": "über DAZN"
@@ -666,6 +711,11 @@
    "gast": "Detroit Lions",
    "sender": [
     {
+     "name": "NITRO",
+     "art": "free",
+     "info": "Konferenz"
+    },
+    {
      "name": "NFL Game Pass",
      "art": "pay",
      "info": "über DAZN"
@@ -680,6 +730,11 @@
    "heim": "San Francisco 49ers",
    "gast": "Philadelphia Eagles",
    "sender": [
+    {
+     "name": "NITRO",
+     "art": "free",
+     "info": "Konferenz"
+    },
     {
      "name": "NFL Game Pass",
      "art": "pay",
