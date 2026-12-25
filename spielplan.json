@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-24T07:25:00+01:00",
+ "aktualisiert": "2026-12-25T07:40:00+01:00",
  "bayern": [
   {
    "anstoss": "2027-01-09T18:30:00+01:00",
@@ -198,26 +198,6 @@
   }
  ],
  "nfl": [
-  {
-   "anstoss": "2026-12-25T02:15:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 16",
-   "heim": "Philadelphia Eagles",
-   "gast": "Houston Texans",
-   "sender": [
-    {
-     "name": "RTL",
-     "art": "free",
-     "info": ""
-    },
-    {
-     "name": "Sky",
-     "art": "pay",
-     "info": "Sky Sport NFL & Sky Sport Top Event"
-    }
-   ],
-   "bestaetigt": true
-  },
   {
    "anstoss": "2026-12-25T19:00:00+01:00",
    "wettbewerb": "NFL",
@@ -1398,7 +1378,7 @@
    ]
   },
   "nfl": {
-   "stand": "nach Woche 15",
+   "stand": "nach Woche 15 und dem Donnerstagsspiel von Woche 16",
    "divisionen": [
     {
      "name": "AFC East",
@@ -1487,11 +1467,11 @@
       },
       {
        "team": "Houston Texans",
-       "s": 5,
+       "s": 6,
        "n": 9,
        "u": 0,
-       "pf": 324,
-       "pa": 296
+       "pf": 341,
+       "pa": 309
       },
       {
        "team": "Indianapolis Colts",
@@ -1578,10 +1558,10 @@
       {
        "team": "Philadelphia Eagles",
        "s": 4,
-       "n": 10,
+       "n": 11,
        "u": 0,
-       "pf": 261,
-       "pa": 366
+       "pf": 274,
+       "pa": 383
       }
      ]
     },
