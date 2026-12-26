@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-25T07:40:00+01:00",
+ "aktualisiert": "2026-12-26T07:35:00+01:00",
  "bayern": [
   {
    "anstoss": "2027-01-09T18:30:00+01:00",
@@ -198,61 +198,6 @@
   }
  ],
  "nfl": [
-  {
-   "anstoss": "2026-12-25T19:00:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 16",
-   "heim": "Chicago Bears",
-   "gast": "Green Bay Packers",
-   "sender": [
-    {
-     "name": "Netflix",
-     "art": "pay",
-     "info": ""
-    },
-    {
-     "name": "NFL Game Pass",
-     "art": "pay",
-     "info": "über DAZN"
-    }
-   ],
-   "bestaetigt": true
-  },
-  {
-   "anstoss": "2026-12-25T22:30:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 16",
-   "heim": "Denver Broncos",
-   "gast": "Buffalo Bills",
-   "sender": [
-    {
-     "name": "Netflix",
-     "art": "pay",
-     "info": ""
-    },
-    {
-     "name": "NFL Game Pass",
-     "art": "pay",
-     "info": "über DAZN"
-    }
-   ],
-   "bestaetigt": true
-  },
-  {
-   "anstoss": "2026-12-26T02:15:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 16",
-   "heim": "Seattle Seahawks",
-   "gast": "Los Angeles Rams",
-   "sender": [
-    {
-     "name": "NFL Game Pass",
-     "art": "pay",
-     "info": "über DAZN"
-    }
-   ],
-   "bestaetigt": true
-  },
   {
    "anstoss": "2026-12-26T22:30:00+01:00",
    "wettbewerb": "NFL",
@@ -1378,18 +1323,18 @@
    ]
   },
   "nfl": {
-   "stand": "nach Woche 15 und dem Donnerstagsspiel von Woche 16",
+   "stand": "nach Woche 15 und den Spielen von Donnerstag und Freitag (Weihnachten) aus Woche 16",
    "divisionen": [
     {
      "name": "AFC East",
      "teams": [
       {
        "team": "Buffalo Bills",
-       "s": 12,
+       "s": 13,
        "n": 2,
        "u": 0,
-       "pf": 424,
-       "pa": 309
+       "pf": 448,
+       "pa": 329
       },
       {
        "team": "New England Patriots",
@@ -1497,10 +1442,10 @@
       {
        "team": "Denver Broncos",
        "s": 11,
-       "n": 3,
+       "n": 4,
        "u": 0,
-       "pf": 337,
-       "pa": 299
+       "pf": 357,
+       "pa": 323
       },
       {
        "team": "Kansas City Chiefs",
@@ -1570,11 +1515,11 @@
      "teams": [
       {
        "team": "Chicago Bears",
-       "s": 11,
+       "s": 12,
        "n": 3,
        "u": 0,
-       "pf": 385,
-       "pa": 298
+       "pf": 406,
+       "pa": 317
       },
       {
        "team": "Detroit Lions",
@@ -1595,10 +1540,10 @@
       {
        "team": "Green Bay Packers",
        "s": 8,
-       "n": 6,
+       "n": 7,
        "u": 0,
-       "pf": 337,
-       "pa": 314
+       "pf": 356,
+       "pa": 335
       }
      ]
     },
@@ -1652,19 +1597,19 @@
       },
       {
        "team": "Seattle Seahawks",
-       "s": 9,
+       "s": 10,
        "n": 5,
        "u": 0,
-       "pf": 339,
-       "pa": 232
+       "pf": 359,
+       "pa": 245
       },
       {
        "team": "Los Angeles Rams",
        "s": 8,
-       "n": 6,
+       "n": 7,
        "u": 0,
-       "pf": 326,
-       "pa": 267
+       "pf": 339,
+       "pa": 287
       },
       {
        "team": "Arizona Cardinals",
