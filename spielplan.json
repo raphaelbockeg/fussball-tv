@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-26T07:35:00+01:00",
+ "aktualisiert": "2026-12-27T07:24:00+01:00",
  "bayern": [
   {
    "anstoss": "2027-01-09T18:30:00+01:00",
@@ -198,36 +198,6 @@
   }
  ],
  "nfl": [
-  {
-   "anstoss": "2026-12-26T22:30:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 16",
-   "heim": "Indianapolis Colts",
-   "gast": "Cincinnati Bengals",
-   "sender": [
-    {
-     "name": "NFL Game Pass",
-     "art": "pay",
-     "info": "über DAZN"
-    }
-   ],
-   "bestaetigt": true
-  },
-  {
-   "anstoss": "2026-12-27T02:00:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 16",
-   "heim": "Minnesota Vikings",
-   "gast": "Washington Commanders",
-   "sender": [
-    {
-     "name": "NFL Game Pass",
-     "art": "pay",
-     "info": "über DAZN"
-    }
-   ],
-   "bestaetigt": true
-  },
   {
    "anstoss": "2026-12-27T19:00:00+01:00",
    "wettbewerb": "NFL",
@@ -1323,7 +1293,7 @@
    ]
   },
   "nfl": {
-   "stand": "nach Woche 15 und den Spielen von Donnerstag und Freitag (Weihnachten) aus Woche 16",
+   "stand": "nach Woche 15 und den Spielen von Donnerstag bis Samstag aus Woche 16",
    "divisionen": [
     {
      "name": "AFC East",
@@ -1367,11 +1337,11 @@
      "teams": [
       {
        "team": "Cincinnati Bengals",
-       "s": 9,
+       "s": 10,
        "n": 5,
        "u": 0,
-       "pf": 377,
-       "pa": 316
+       "pf": 418,
+       "pa": 339
       },
       {
        "team": "Pittsburgh Steelers",
@@ -1421,10 +1391,10 @@
       {
        "team": "Indianapolis Colts",
        "s": 4,
-       "n": 10,
+       "n": 11,
        "u": 0,
-       "pf": 282,
-       "pa": 351
+       "pf": 305,
+       "pa": 392
       },
       {
        "team": "Tennessee Titans",
@@ -1486,11 +1456,11 @@
       },
       {
        "team": "Washington Commanders",
-       "s": 6,
+       "s": 7,
        "n": 7,
        "u": 1,
-       "pf": 308,
-       "pa": 328
+       "pf": 325,
+       "pa": 338
       },
       {
        "team": "Dallas Cowboys",
@@ -1532,10 +1502,10 @@
       {
        "team": "Minnesota Vikings",
        "s": 10,
-       "n": 4,
+       "n": 5,
        "u": 0,
-       "pf": 278,
-       "pa": 228
+       "pf": 288,
+       "pa": 245
       },
       {
        "team": "Green Bay Packers",
