@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-27T07:24:00+01:00",
+ "aktualisiert": "2026-12-28T07:25:00+01:00",
  "bayern": [
   {
    "anstoss": "2027-01-09T18:30:00+01:00",
@@ -199,161 +199,6 @@
  ],
  "nfl": [
   {
-   "anstoss": "2026-12-27T19:00:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 16",
-   "heim": "Atlanta Falcons",
-   "gast": "Tampa Bay Buccaneers",
-   "sender": [
-    {
-     "name": "Sky",
-     "art": "pay",
-     "info": "Konferenz & NFL RedZone"
-    }
-   ],
-   "bestaetigt": true
-  },
-  {
-   "anstoss": "2026-12-27T19:00:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 16",
-   "heim": "Baltimore Ravens",
-   "gast": "Cleveland Browns",
-   "sender": [
-    {
-     "name": "Sky",
-     "art": "pay",
-     "info": "Sky Sport 1"
-    }
-   ],
-   "bestaetigt": true
-  },
-  {
-   "anstoss": "2026-12-27T19:00:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 16",
-   "heim": "Miami Dolphins",
-   "gast": "Los Angeles Chargers",
-   "sender": [
-    {
-     "name": "Sky",
-     "art": "pay",
-     "info": "Konferenz & NFL RedZone"
-    }
-   ],
-   "bestaetigt": true
-  },
-  {
-   "anstoss": "2026-12-27T19:00:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 16",
-   "heim": "New Orleans Saints",
-   "gast": "Arizona Cardinals",
-   "sender": [
-    {
-     "name": "Sky",
-     "art": "pay",
-     "info": "Konferenz & NFL RedZone"
-    }
-   ],
-   "bestaetigt": true
-  },
-  {
-   "anstoss": "2026-12-27T19:00:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 16",
-   "heim": "New York Jets",
-   "gast": "New England Patriots",
-   "sender": [
-    {
-     "name": "RTL+",
-     "art": "pay",
-     "info": "Premium-Abo, nur Stream"
-    },
-    {
-     "name": "Sky",
-     "art": "pay",
-     "info": "Konferenz & NFL RedZone"
-    }
-   ],
-   "bestaetigt": true
-  },
-  {
-   "anstoss": "2026-12-27T19:00:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 16",
-   "heim": "Pittsburgh Steelers",
-   "gast": "Carolina Panthers",
-   "sender": [
-    {
-     "name": "RTL",
-     "art": "free",
-     "info": ""
-    },
-    {
-     "name": "Sky",
-     "art": "pay",
-     "info": "Konferenz & NFL RedZone"
-    }
-   ],
-   "bestaetigt": true
-  },
-  {
-   "anstoss": "2026-12-27T22:05:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 16",
-   "heim": "Las Vegas Raiders",
-   "gast": "Tennessee Titans",
-   "sender": [
-    {
-     "name": "Sky",
-     "art": "pay",
-     "info": "Sky Sport 1"
-    }
-   ],
-   "bestaetigt": true
-  },
-  {
-   "anstoss": "2026-12-27T22:25:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 16",
-   "heim": "Kansas City Chiefs",
-   "gast": "San Francisco 49ers",
-   "sender": [
-    {
-     "name": "RTL",
-     "art": "free",
-     "info": ""
-    },
-    {
-     "name": "Sky",
-     "art": "pay",
-     "info": "Konferenz & NFL RedZone"
-    }
-   ],
-   "bestaetigt": true
-  },
-  {
-   "anstoss": "2026-12-28T02:20:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 16",
-   "heim": "Dallas Cowboys",
-   "gast": "Jacksonville Jaguars",
-   "sender": [
-    {
-     "name": "RTL",
-     "art": "free",
-     "info": ""
-    },
-    {
-     "name": "Sky",
-     "art": "pay",
-     "info": "Sky Sport NFL"
-    }
-   ],
-   "bestaetigt": true
-  },
-  {
    "anstoss": "2026-12-29T02:15:00+01:00",
    "wettbewerb": "NFL",
    "runde": "Woche 16",
@@ -368,7 +213,7 @@
     {
      "name": "Sky",
      "art": "pay",
-     "info": "Sky Sport NFL"
+     "info": "Sky Sport NFL, Sky Sport Top Event"
     }
    ],
    "bestaetigt": true
@@ -1293,7 +1138,7 @@
    ]
   },
   "nfl": {
-   "stand": "nach Woche 15 und den Spielen von Donnerstag bis Samstag aus Woche 16",
+   "stand": "nach Woche 16 (ohne Montagsspiel Lions–Giants)",
    "divisionen": [
     {
      "name": "AFC East",
@@ -1309,26 +1154,26 @@
       {
        "team": "New England Patriots",
        "s": 8,
-       "n": 6,
+       "n": 7,
        "u": 0,
        "pf": 314,
-       "pa": 306
+       "pa": 340
       },
       {
        "team": "New York Jets",
-       "s": 5,
+       "s": 6,
        "n": 9,
        "u": 0,
-       "pf": 301,
+       "pf": 335,
        "pa": 328
       },
       {
        "team": "Miami Dolphins",
        "s": 1,
-       "n": 13,
+       "n": 14,
        "u": 0,
-       "pf": 209,
-       "pa": 371
+       "pf": 229,
+       "pa": 393
       }
      ]
     },
@@ -1346,26 +1191,26 @@
       {
        "team": "Pittsburgh Steelers",
        "s": 8,
-       "n": 5,
+       "n": 6,
        "u": 1,
-       "pf": 276,
-       "pa": 256
+       "pf": 282,
+       "pa": 272
       },
       {
        "team": "Cleveland Browns",
        "s": 8,
-       "n": 6,
+       "n": 7,
        "u": 0,
-       "pf": 268,
-       "pa": 280
+       "pf": 288,
+       "pa": 303
       },
       {
        "team": "Baltimore Ravens",
-       "s": 4,
+       "s": 5,
        "n": 9,
        "u": 1,
-       "pf": 310,
-       "pa": 366
+       "pf": 333,
+       "pa": 386
       }
      ]
     },
@@ -1374,11 +1219,11 @@
      "teams": [
       {
        "team": "Jacksonville Jaguars",
-       "s": 10,
+       "s": 11,
        "n": 4,
        "u": 0,
-       "pf": 376,
-       "pa": 233
+       "pf": 406,
+       "pa": 257
       },
       {
        "team": "Houston Texans",
@@ -1399,10 +1244,10 @@
       {
        "team": "Tennessee Titans",
        "s": 3,
-       "n": 11,
+       "n": 12,
        "u": 0,
-       "pf": 288,
-       "pa": 392
+       "pf": 298,
+       "pa": 408
       }
      ]
     },
@@ -1419,27 +1264,27 @@
       },
       {
        "team": "Kansas City Chiefs",
-       "s": 9,
+       "s": 10,
        "n": 5,
        "u": 0,
-       "pf": 338,
-       "pa": 239
+       "pf": 358,
+       "pa": 248
       },
       {
        "team": "Las Vegas Raiders",
-       "s": 5,
+       "s": 6,
        "n": 9,
        "u": 0,
-       "pf": 339,
-       "pa": 412
+       "pf": 355,
+       "pa": 422
       },
       {
        "team": "Los Angeles Chargers",
-       "s": 2,
+       "s": 3,
        "n": 12,
        "u": 0,
-       "pf": 252,
-       "pa": 370
+       "pf": 274,
+       "pa": 390
       }
      ]
     },
@@ -1465,10 +1310,10 @@
       {
        "team": "Dallas Cowboys",
        "s": 5,
-       "n": 9,
+       "n": 10,
        "u": 0,
-       "pf": 408,
-       "pa": 417
+       "pf": 432,
+       "pa": 447
       },
       {
        "team": "Philadelphia Eagles",
@@ -1522,35 +1367,35 @@
      "teams": [
       {
        "team": "Carolina Panthers",
-       "s": 8,
+       "s": 9,
        "n": 6,
        "u": 0,
-       "pf": 406,
-       "pa": 374
+       "pf": 422,
+       "pa": 380
       },
       {
        "team": "Tampa Bay Buccaneers",
-       "s": 5,
+       "s": 6,
        "n": 9,
        "u": 0,
-       "pf": 316,
-       "pa": 323
+       "pf": 342,
+       "pa": 332
+      },
+      {
+       "team": "New Orleans Saints",
+       "s": 5,
+       "n": 10,
+       "u": 0,
+       "pf": 352,
+       "pa": 397
       },
       {
        "team": "Atlanta Falcons",
        "s": 4,
-       "n": 10,
+       "n": 11,
        "u": 0,
-       "pf": 262,
-       "pa": 354
-      },
-      {
-       "team": "New Orleans Saints",
-       "s": 4,
-       "n": 10,
-       "u": 0,
-       "pf": 311,
-       "pa": 381
+       "pf": 271,
+       "pa": 380
       }
      ]
     },
@@ -1560,10 +1405,10 @@
       {
        "team": "San Francisco 49ers",
        "s": 13,
-       "n": 1,
+       "n": 2,
        "u": 0,
-       "pf": 427,
-       "pa": 279
+       "pf": 436,
+       "pa": 299
       },
       {
        "team": "Seattle Seahawks",
@@ -1584,10 +1429,10 @@
       {
        "team": "Arizona Cardinals",
        "s": 4,
-       "n": 10,
+       "n": 11,
        "u": 0,
-       "pf": 261,
-       "pa": 423
+       "pf": 277,
+       "pa": 464
       }
      ]
     }
