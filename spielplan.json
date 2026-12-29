@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-28T07:25:00+01:00",
+ "aktualisiert": "2026-12-29T07:40:00+01:00",
  "bayern": [
   {
    "anstoss": "2027-01-09T18:30:00+01:00",
@@ -198,26 +198,6 @@
   }
  ],
  "nfl": [
-  {
-   "anstoss": "2026-12-29T02:15:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 16",
-   "heim": "Detroit Lions",
-   "gast": "New York Giants",
-   "sender": [
-    {
-     "name": "RTL",
-     "art": "free",
-     "info": ""
-    },
-    {
-     "name": "Sky",
-     "art": "pay",
-     "info": "Sky Sport NFL, Sky Sport Top Event"
-    }
-   ],
-   "bestaetigt": true
-  },
   {
    "anstoss": "2027-01-01T02:15:00+01:00",
    "wettbewerb": "NFL",
@@ -1138,7 +1118,7 @@
    ]
   },
   "nfl": {
-   "stand": "nach Woche 16 (ohne Montagsspiel Lions–Giants)",
+   "stand": "nach Woche 16",
    "divisionen": [
     {
      "name": "AFC East",
@@ -1294,10 +1274,10 @@
       {
        "team": "New York Giants",
        "s": 8,
-       "n": 5,
+       "n": 6,
        "u": 1,
-       "pf": 314,
-       "pa": 328
+       "pf": 324,
+       "pa": 345
       },
       {
        "team": "Washington Commanders",
@@ -1338,11 +1318,11 @@
       },
       {
        "team": "Detroit Lions",
-       "s": 11,
+       "s": 12,
        "n": 3,
        "u": 0,
-       "pf": 401,
-       "pa": 319
+       "pf": 418,
+       "pa": 329
       },
       {
        "team": "Minnesota Vikings",
