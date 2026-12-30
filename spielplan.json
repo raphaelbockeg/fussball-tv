@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-29T07:40:00+01:00",
+ "aktualisiert": "2026-12-30T07:25:00+01:00",
  "bayern": [
   {
    "anstoss": "2027-01-09T18:30:00+01:00",
@@ -206,12 +206,17 @@
    "gast": "Baltimore Ravens",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Sky Sport NFL, Sky Sport Top Event"
+    },
+    {
+     "name": "RTL",
+     "art": "free",
+     "info": ""
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2027-01-02T22:30:00+01:00",
@@ -226,7 +231,7 @@
      "info": "über DAZN"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2027-01-03T02:00:00+01:00",
@@ -241,7 +246,7 @@
      "info": "über DAZN"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2027-01-03T19:00:00+01:00",
@@ -251,17 +256,17 @@
    "gast": "Los Angeles Rams",
    "sender": [
     {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Sky Sport 1"
+    },
+    {
      "name": "NITRO",
      "art": "free",
      "info": "Konferenz"
-    },
-    {
-     "name": "NFL Game Pass",
-     "art": "pay",
-     "info": "über DAZN"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2027-01-03T19:00:00+01:00",
@@ -271,17 +276,17 @@
    "gast": "New Orleans Saints",
    "sender": [
     {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Konferenz & NFL RedZone"
+    },
+    {
      "name": "NITRO",
      "art": "free",
      "info": "Konferenz"
-    },
-    {
-     "name": "NFL Game Pass",
-     "art": "pay",
-     "info": "über DAZN"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2027-01-03T19:00:00+01:00",
@@ -291,17 +296,22 @@
    "gast": "Seattle Seahawks",
    "sender": [
     {
+     "name": "RTL",
+     "art": "free",
+     "info": ""
+    },
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Konferenz & NFL RedZone"
+    },
+    {
      "name": "NITRO",
      "art": "free",
      "info": "Konferenz"
-    },
-    {
-     "name": "NFL Game Pass",
-     "art": "pay",
-     "info": "über DAZN"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2027-01-03T19:00:00+01:00",
@@ -311,17 +321,17 @@
    "gast": "Indianapolis Colts",
    "sender": [
     {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Konferenz & NFL RedZone"
+    },
+    {
      "name": "NITRO",
      "art": "free",
      "info": "Konferenz"
-    },
-    {
-     "name": "NFL Game Pass",
-     "art": "pay",
-     "info": "über DAZN"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2027-01-03T19:00:00+01:00",
@@ -331,17 +341,22 @@
    "gast": "New York Giants",
    "sender": [
     {
+     "name": "RTL+",
+     "art": "pay",
+     "info": "Premium-Abo, nur Stream"
+    },
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Konferenz & NFL RedZone"
+    },
+    {
      "name": "NITRO",
      "art": "free",
      "info": "Konferenz"
-    },
-    {
-     "name": "NFL Game Pass",
-     "art": "pay",
-     "info": "über DAZN"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2027-01-03T19:00:00+01:00",
@@ -351,17 +366,17 @@
    "gast": "Buffalo Bills",
    "sender": [
     {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Konferenz & NFL RedZone"
+    },
+    {
      "name": "NITRO",
      "art": "free",
      "info": "Konferenz"
-    },
-    {
-     "name": "NFL Game Pass",
-     "art": "pay",
-     "info": "über DAZN"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2027-01-03T19:00:00+01:00",
@@ -371,17 +386,17 @@
    "gast": "Minnesota Vikings",
    "sender": [
     {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Konferenz & NFL RedZone"
+    },
+    {
      "name": "NITRO",
      "art": "free",
      "info": "Konferenz"
-    },
-    {
-     "name": "NFL Game Pass",
-     "art": "pay",
-     "info": "über DAZN"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2027-01-03T19:00:00+01:00",
@@ -391,17 +406,17 @@
    "gast": "Pittsburgh Steelers",
    "sender": [
     {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Konferenz & NFL RedZone"
+    },
+    {
      "name": "NITRO",
      "art": "free",
      "info": "Konferenz"
-    },
-    {
-     "name": "NFL Game Pass",
-     "art": "pay",
-     "info": "über DAZN"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2027-01-03T22:05:00+01:00",
@@ -411,17 +426,17 @@
    "gast": "Las Vegas Raiders",
    "sender": [
     {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Konferenz & NFL RedZone"
+    },
+    {
      "name": "NITRO",
      "art": "free",
      "info": "Konferenz"
-    },
-    {
-     "name": "NFL Game Pass",
-     "art": "pay",
-     "info": "über DAZN"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2027-01-03T22:25:00+01:00",
@@ -431,17 +446,22 @@
    "gast": "Detroit Lions",
    "sender": [
     {
+     "name": "RTL",
+     "art": "free",
+     "info": ""
+    },
+    {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Konferenz & NFL RedZone"
+    },
+    {
      "name": "NITRO",
      "art": "free",
      "info": "Konferenz"
-    },
-    {
-     "name": "NFL Game Pass",
-     "art": "pay",
-     "info": "über DAZN"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2027-01-03T22:25:00+01:00",
@@ -451,17 +471,17 @@
    "gast": "Philadelphia Eagles",
    "sender": [
     {
+     "name": "Sky",
+     "art": "pay",
+     "info": "Sky Sport 1"
+    },
+    {
      "name": "NITRO",
      "art": "free",
      "info": "Konferenz"
-    },
-    {
-     "name": "NFL Game Pass",
-     "art": "pay",
-     "info": "über DAZN"
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2027-01-04T02:20:00+01:00",
@@ -471,12 +491,17 @@
    "gast": "Denver Broncos",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Sky Sport NFL, Sky Sport Top Event"
+    },
+    {
+     "name": "RTL",
+     "art": "free",
+     "info": ""
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   },
   {
    "anstoss": "2027-01-05T02:15:00+01:00",
@@ -486,12 +511,17 @@
    "gast": "Houston Texans",
    "sender": [
     {
-     "name": "NFL Game Pass",
+     "name": "Sky",
      "art": "pay",
-     "info": "über DAZN"
+     "info": "Sky Sport NFL, Sky Sport Top Event"
+    },
+    {
+     "name": "RTL",
+     "art": "free",
+     "info": ""
     }
    ],
-   "bestaetigt": false
+   "bestaetigt": true
   }
  ],
  "tabellen": {
