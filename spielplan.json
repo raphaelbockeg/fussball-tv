@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-31T07:45:00+01:00",
+ "aktualisiert": "2027-01-01T07:35:00+01:00",
  "bayern": [
   {
    "anstoss": "2027-01-09T18:30:00+01:00",
@@ -198,26 +198,6 @@
   }
  ],
  "nfl": [
-  {
-   "anstoss": "2027-01-01T02:15:00+01:00",
-   "wettbewerb": "NFL",
-   "runde": "Woche 17",
-   "heim": "Cincinnati Bengals",
-   "gast": "Baltimore Ravens",
-   "sender": [
-    {
-     "name": "Sky",
-     "art": "pay",
-     "info": "Sky Sport NFL, Sky Sport Top Event"
-    },
-    {
-     "name": "RTL",
-     "art": "free",
-     "info": ""
-    }
-   ],
-   "bestaetigt": true
-  },
   {
    "anstoss": "2027-01-02T22:30:00+01:00",
    "wettbewerb": "NFL",
@@ -1148,7 +1128,7 @@
    ]
   },
   "nfl": {
-   "stand": "nach Woche 16",
+   "stand": "nach Woche 16 und dem Donnerstagsspiel der Woche 17",
    "divisionen": [
     {
      "name": "AFC East",
@@ -1192,11 +1172,11 @@
      "teams": [
       {
        "team": "Cincinnati Bengals",
-       "s": 10,
+       "s": 11,
        "n": 5,
        "u": 0,
-       "pf": 418,
-       "pa": 339
+       "pf": 455,
+       "pa": 369
       },
       {
        "team": "Pittsburgh Steelers",
@@ -1217,10 +1197,10 @@
       {
        "team": "Baltimore Ravens",
        "s": 5,
-       "n": 9,
+       "n": 10,
        "u": 1,
-       "pf": 333,
-       "pa": 386
+       "pf": 363,
+       "pa": 423
       }
      ]
     },
